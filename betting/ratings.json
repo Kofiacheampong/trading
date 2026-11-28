@@ -4,12 +4,12 @@
   "defense": 0.257
  },
  "Manchester City": {
-  "attack": 2.037,
+  "attack": 2.036,
   "defense": 0.665
  },
  "Manchester United": {
   "attack": 0.801,
-  "defense": 1.646
+  "defense": 1.645
  },
  "Aston Villa": {
   "attack": 0.935,
@@ -36,8 +36,8 @@
   "defense": 0.751
  },
  "Chelsea": {
-  "attack": 0.96,
-  "defense": 1.256
+  "attack": 0.961,
+  "defense": 1.265
  },
  "Fulham": {
   "attack": 1.032,
@@ -45,7 +45,7 @@
  },
  "Newcastle United": {
   "attack": 1.197,
-  "defense": 1.222
+  "defense": 1.221
  },
  "Everton": {
   "attack": 0.592,
@@ -57,11 +57,11 @@
  },
  "Crystal Palace": {
   "attack": 0.574,
-  "defense": 1.495
+  "defense": 1.494
  },
  "Nottingham Forest": {
-  "attack": 0.538,
-  "defense": 1.35
+  "attack": 0.542,
+  "defense": 1.351
  },
  "Tottenham Hotspur": {
   "attack": 0.503,
@@ -69,11 +69,11 @@
  },
  "Coventry City": {
   "attack": 0.726,
-  "defense": 1.477
+  "defense": 1.476
  },
  "Ipswich Town": {
   "attack": 0.84,
-  "defense": 1.857
+  "defense": 1.856
  },
  "Hull City": {
   "attack": 0.769,
