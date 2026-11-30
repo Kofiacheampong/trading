@@ -1,6 +1,14 @@
 {
- "cash": 1527.85666193051,
- "positions": {},
+ "cash": 1407.85666193051,
+ "positions": {
+  "LULU": {
+   "shares": 1.1874,
+   "entry": 101.05999755859375,
+   "entry_date": "2026-11-30",
+   "notional": 120.0,
+   "sma20": 107.28
+  }
+ },
  "closed": [
   {
    "ticker": "ZTS",
@@ -679,6 +687,33 @@
    "spot": 243.23,
    "expiry": "2026-12-18",
    "credit": 3.2,
+   "outcome": null
+  },
+  {
+   "ticker": "LULU",
+   "date": "2026-11-30",
+   "strike": 90.0,
+   "spot": 101.06,
+   "expiry": "2026-12-04",
+   "credit": 0.06,
+   "outcome": null
+  },
+  {
+   "ticker": "KMB",
+   "date": "2026-11-30",
+   "strike": 97.5,
+   "spot": 107.8,
+   "expiry": "2026-12-04",
+   "credit": 1.17,
+   "outcome": null
+  },
+  {
+   "ticker": "PYPL",
+   "date": "2026-11-30",
+   "strike": 52.5,
+   "spot": 59.16,
+   "expiry": "2026-12-04",
+   "credit": 0.63,
    "outcome": null
   }
  ],
@@ -4204,6 +4239,48 @@
     "oversold_quality(-80% vs 200ma)",
     "rsi(26)"
    ]
+  },
+  {
+   "ticker": "RCAT",
+   "date": "2026-11-30",
+   "price": 2.32,
+   "score": 82.5,
+   "rsi": 34.7,
+   "relvol": 1.48,
+   "vs_200ma": -75.3,
+   "vs_52w_high": -86.6,
+   "flags": [
+    "oversold_quality(-75% vs 200ma)",
+    "rsi(35)",
+    "early_reversal"
+   ]
+  },
+  {
+   "ticker": "TE",
+   "date": "2026-11-30",
+   "price": 1.29,
+   "score": 62.5,
+   "rsi": 33.1,
+   "relvol": 0.61,
+   "vs_200ma": -76.3,
+   "vs_52w_high": -89.3,
+   "flags": [
+    "oversold_quality(-76% vs 200ma)",
+    "rsi(33)"
+   ]
+  },
+  {
+   "ticker": "KTOS",
+   "date": "2026-11-30",
+   "price": 30.7,
+   "score": 55.5,
+   "rsi": 39.2,
+   "relvol": 0.75,
+   "vs_200ma": -46.0,
+   "vs_52w_high": -76.5,
+   "flags": [
+    "oversold_quality(-46% vs 200ma)"
+   ]
   }
  ],
  "lottery": {
@@ -4551,6 +4628,14 @@
    "side": "short",
    "entry": 7070.75,
    "exit": 7040.75,
+   "reason": "tp",
+   "pnl": 150.0
+  },
+  {
+   "date": "2026-11-30",
+   "side": "long",
+   "entry": 7326.0,
+   "exit": 7356.0,
    "reason": "tp",
    "pnl": 150.0
   }
@@ -6304,6 +6389,41 @@
    "reason": "sma20>sma50 uptrend",
    "s20": 248.52,
    "s50": 242.84
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "LULU",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 107.28,
+   "s50": 102.24
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "KMB",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 108.48,
+   "s50": 104.43
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "ZTS",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 82.61,
+   "s50": 78.05
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "PYPL",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 58.16,
+   "s50": 56.38
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "PAYC",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 247.27,
+   "s50": 243.1
   }
  ],
  "value_cache": {
@@ -7300,15 +7420,10 @@
  },
  "fetch_health": {
   "es_5m": {
-   "last_ok": "2026-11-27T21:15:07+00:00",
-   "last_try": "2026-11-27T21:15:07+00:00",
+   "last_ok": "2026-11-30T21:15:07+00:00",
+   "last_try": "2026-11-30T21:15:07+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-11-06T21:15:07+00:00",
-     "ok": true,
-     "note": "194 bars for 2026-11-06"
-    },
     {
      "ts": "2026-11-09T21:15:08+00:00",
      "ok": true,
@@ -7363,19 +7478,19 @@
      "ts": "2026-11-27T21:15:07+00:00",
      "ok": true,
      "note": "43 bars for 2026-11-27"
+    },
+    {
+     "ts": "2026-11-30T21:15:07+00:00",
+     "ok": true,
+     "note": "195 bars for 2026-11-30"
     }
    ]
   },
   "yahoo": {
-   "last_ok": "2026-11-27T21:15:07+00:00",
-   "last_try": "2026-11-27T21:15:07+00:00",
+   "last_ok": "2026-11-30T21:15:07+00:00",
+   "last_try": "2026-11-30T21:15:07+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-11-06T21:15:07+00:00",
-     "ok": true,
-     "note": "ok=4 fail=0"
-    },
     {
      "ts": "2026-11-09T21:15:08+00:00",
      "ok": true,
@@ -7430,6 +7545,11 @@
      "ts": "2026-11-27T21:15:07+00:00",
      "ok": true,
      "note": "ok=11 fail=0"
+    },
+    {
+     "ts": "2026-11-30T21:15:07+00:00",
+     "ok": true,
+     "note": "ok=5 fail=0"
     }
    ]
   }

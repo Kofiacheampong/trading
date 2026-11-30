@@ -1,0 +1,122 @@
+{
+ "Atlanta Hawks": {
+  "off": 1.0211,
+  "def": 0.9931
+ },
+ "Boston Celtics": {
+  "off": 0.9858,
+  "def": 0.936
+ },
+ "Brooklyn Nets": {
+  "off": 0.9853,
+  "def": 1.0408
+ },
+ "Charlotte Hornets": {
+  "off": 0.9264,
+  "def": 0.988
+ },
+ "Chicago Bulls": {
+  "off": 1.021,
+  "def": 1.0589
+ },
+ "Cleveland Cavaliers": {
+  "off": 1.031,
+  "def": 1.0298
+ },
+ "Dallas Mavericks": {
+  "off": 1.0003,
+  "def": 0.9921
+ },
+ "Denver Nuggets": {
+  "off": 1.0188,
+  "def": 1.0153
+ },
+ "Detroit Pistons": {
+  "off": 0.9961,
+  "def": 0.9596
+ },
+ "Golden State Warriors": {
+  "off": 0.9878,
+  "def": 0.9923
+ },
+ "Houston Rockets": {
+  "off": 1.0391,
+  "def": 0.9746
+ },
+ "Indiana Pacers": {
+  "off": 0.987,
+  "def": 1.0149
+ },
+ "Los Angeles Clippers": {
+  "off": 0.9762,
+  "def": 1.0212
+ },
+ "Los Angeles Lakers": {
+  "off": 1.0307,
+  "def": 0.9884
+ },
+ "Memphis Grizzlies": {
+  "off": 1.0384,
+  "def": 0.9825
+ },
+ "Miami Heat": {
+  "off": 1.0434,
+  "def": 1.0355
+ },
+ "Milwaukee Bucks": {
+  "off": 0.9748,
+  "def": 1.0437
+ },
+ "Minnesota Timberwolves": {
+  "off": 1.0204,
+  "def": 0.9531
+ },
+ "New Orleans Pelicans": {
+  "off": 1.0068,
+  "def": 1.055
+ },
+ "New York Knicks": {
+  "off": 0.9768,
+  "def": 0.9468
+ },
+ "Oklahoma City Thunder": {
+  "off": 1.0007,
+  "def": 0.9863
+ },
+ "Orlando Magic": {
+  "off": 0.9674,
+  "def": 0.985
+ },
+ "Philadelphia 76ers": {
+  "off": 1.0068,
+  "def": 0.9979
+ },
+ "Phoenix Suns": {
+  "off": 1.0021,
+  "def": 1.0128
+ },
+ "Portland Trail Blazers": {
+  "off": 1.0247,
+  "def": 0.9776
+ },
+ "Sacramento Kings": {
+  "off": 0.9584,
+  "def": 1.0453
+ },
+ "San Antonio Spurs": {
+  "off": 1.0268,
+  "def": 0.9509
+ },
+ "Toronto Raptors": {
+  "off": 0.9983,
+  "def": 0.9855
+ },
+ "Utah Jazz": {
+  "off": 0.9681,
+  "def": 1.0149
+ },
+ "Washington Wizards": {
+  "off": 0.9791,
+  "def": 1.0222
+ }
+}
