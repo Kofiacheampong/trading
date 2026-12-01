@@ -1,82 +1,82 @@
 {
- "Borussia Dortmund": {
-  "attack": 1.03,
-  "defense": 1.009
- },
- "Paris Saint-Germain": {
-  "attack": 1.019,
-  "defense": 1.009
- },
- "Atletico Madrid": {
-  "attack": 1.02,
-  "defense": 0.938
- },
- "AEK Athens": {
-  "attack": 1.018,
-  "defense": 1.019
- },
- "Villarreal": {
-  "attack": 1.008,
-  "defense": 1.02
- },
- "Galatasaray": {
-  "attack": 1.017,
-  "defense": 0.881
- },
  "Real Betis": {
-  "attack": 1.023,
-  "defense": 0.889
- },
- "Napoli": {
-  "attack": 1.028,
-  "defense": 1.015
- },
- "Lille": {
-  "attack": 1.018,
-  "defense": 1.019
- },
- "Feyenoord": {
-  "attack": 0.879,
-  "defense": 1.016
- },
- "Barcelona": {
-  "attack": 1.019,
-  "defense": 1.009
- },
- "LASK": {
-  "attack": 1.019,
-  "defense": 1.01
- },
- "Club Brugge": {
-  "attack": 0.936,
-  "defense": 1.024
- },
- "Sporting CP": {
-  "attack": 1.017,
-  "defense": 1.023
- },
- "VfB Stuttgart": {
-  "attack": 0.927,
-  "defense": 1.021
- },
- "Viking FK": {
-  "attack": 0.937,
-  "defense": 1.021
- },
- "Slovan Bratislava": {
-  "attack": 0.879,
-  "defense": 1.025
- },
- "Inter Milan": {
-  "attack": 1.021,
+  "attack": 1.015,
   "defense": 0.928
  },
+ "Viking FK": {
+  "attack": 0.959,
+  "defense": 1.014
+ },
+ "Feyenoord": {
+  "attack": 0.921,
+  "defense": 1.01
+ },
+ "Barcelona": {
+  "attack": 1.012,
+  "defense": 1.006
+ },
+ "Galatasaray": {
+  "attack": 1.011,
+  "defense": 0.923
+ },
  "Porto": {
-  "attack": 1.016,
-  "defense": 0.889
+  "attack": 1.01,
+  "defense": 0.928
+ },
+ "Borussia Dortmund": {
+  "attack": 1.02,
+  "defense": 1.006
  },
  "Real Madrid": {
-  "attack": 1.019,
-  "defense": 1.019
+  "attack": 1.012,
+  "defense": 1.012
+ },
+ "Club Brugge": {
+  "attack": 0.958,
+  "defense": 1.016
+ },
+ "Villarreal": {
+  "attack": 1.005,
+  "defense": 1.013
+ },
+ "Napoli": {
+  "attack": 1.018,
+  "defense": 1.01
+ },
+ "Atletico Madrid": {
+  "attack": 1.013,
+  "defense": 0.96
+ },
+ "Sporting CP": {
+  "attack": 1.011,
+  "defense": 1.015
+ },
+ "VfB Stuttgart": {
+  "attack": 0.953,
+  "defense": 1.014
+ },
+ "LASK": {
+  "attack": 1.012,
+  "defense": 1.006
+ },
+ "Paris Saint-Germain": {
+  "attack": 1.012,
+  "defense": 1.006
+ },
+ "Slovan Bratislava": {
+  "attack": 0.921,
+  "defense": 1.016
+ },
+ "Inter Milan": {
+  "attack": 1.014,
+  "defense": 0.953
+ },
+ "Lille": {
+  "attack": 1.012,
+  "defense": 1.012
+ },
+ "AEK Athens": {
+  "attack": 1.012,
+  "defense": 1.012
  }
 }
