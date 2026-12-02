@@ -1,82 +1,82 @@
 {
  "Real Betis": {
-  "attack": 1.015,
-  "defense": 0.928
- },
- "Viking FK": {
-  "attack": 0.959,
-  "defense": 1.014
- },
- "Feyenoord": {
-  "attack": 0.921,
-  "defense": 1.01
+  "attack": 1.01,
+  "defense": 0.953
  },
  "Barcelona": {
-  "attack": 1.012,
-  "defense": 1.006
+  "attack": 1.008,
+  "defense": 1.004
  },
- "Galatasaray": {
-  "attack": 1.011,
-  "defense": 0.923
- },
- "Porto": {
-  "attack": 1.01,
-  "defense": 0.928
- },
- "Borussia Dortmund": {
-  "attack": 1.02,
-  "defense": 1.006
- },
- "Real Madrid": {
-  "attack": 1.012,
-  "defense": 1.012
- },
- "Club Brugge": {
-  "attack": 0.958,
-  "defense": 1.016
+ "Inter Milan": {
+  "attack": 1.009,
+  "defense": 0.969
  },
  "Villarreal": {
-  "attack": 1.005,
-  "defense": 1.013
- },
- "Napoli": {
-  "attack": 1.018,
-  "defense": 1.01
+  "attack": 1.003,
+  "defense": 1.008
  },
  "Atletico Madrid": {
-  "attack": 1.013,
-  "defense": 0.96
+  "attack": 1.008,
+  "defense": 0.974
  },
- "Sporting CP": {
-  "attack": 1.011,
-  "defense": 1.015
- },
- "VfB Stuttgart": {
-  "attack": 0.953,
-  "defense": 1.014
- },
- "LASK": {
-  "attack": 1.012,
-  "defense": 1.006
- },
- "Paris Saint-Germain": {
+ "Napoli": {
   "attack": 1.012,
   "defense": 1.006
  },
  "Slovan Bratislava": {
-  "attack": 0.921,
-  "defense": 1.016
- },
- "Inter Milan": {
-  "attack": 1.014,
-  "defense": 0.953
- },
- "Lille": {
-  "attack": 1.012,
-  "defense": 1.012
+  "attack": 0.949,
+  "defense": 1.01
  },
  "AEK Athens": {
-  "attack": 1.012,
-  "defense": 1.012
+  "attack": 1.008,
+  "defense": 1.008
+ },
+ "Porto": {
+  "attack": 1.006,
+  "defense": 0.953
+ },
+ "Club Brugge": {
+  "attack": 0.973,
+  "defense": 1.01
+ },
+ "Paris Saint-Germain": {
+  "attack": 1.008,
+  "defense": 1.004
+ },
+ "Galatasaray": {
+  "attack": 1.007,
+  "defense": 0.95
+ },
+ "Sporting CP": {
+  "attack": 1.007,
+  "defense": 1.01
+ },
+ "Lille": {
+  "attack": 1.008,
+  "defense": 1.008
+ },
+ "Real Madrid": {
+  "attack": 1.008,
+  "defense": 1.008
+ },
+ "Feyenoord": {
+  "attack": 0.949,
+  "defense": 1.006
+ },
+ "Borussia Dortmund": {
+  "attack": 1.013,
+  "defense": 1.004
+ },
+ "Viking FK": {
+  "attack": 0.973,
+  "defense": 1.009
+ },
+ "LASK": {
+  "attack": 1.008,
+  "defense": 1.004
+ },
+ "VfB Stuttgart": {
+  "attack": 0.969,
+  "defense": 1.009
  }
 }

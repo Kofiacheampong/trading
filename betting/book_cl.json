@@ -835,6 +835,38 @@
    "home_score": 2,
    "away_score": 0,
    "clv": -7.69
+  },
+  {
+   "event_id": "85c1782488b30523109ebc391efbd6b0",
+   "home": "Viking FK",
+   "away": "Feyenoord",
+   "commence": "2026-12-08T17:45:00Z",
+   "market": "h2h_home",
+   "odds": 2.7,
+   "model_prob": 0.387,
+   "edge": 0.04,
+   "stake": 0.5,
+   "entered": "2026-12-02",
+   "closing_odds": null,
+   "closing_ts": null,
+   "result": null,
+   "pnl": null
+  },
+  {
+   "event_id": "c37eddcccf96c6e365db48d92361243e",
+   "home": "Aston Villa",
+   "away": "Paris Saint-Germain",
+   "commence": "2026-12-08T20:00:00Z",
+   "market": "h2h_home",
+   "odds": 3.6,
+   "model_prob": 0.357,
+   "edge": 0.098,
+   "stake": 0.5,
+   "entered": "2026-12-02",
+   "closing_odds": null,
+   "closing_ts": null,
+   "result": null,
+   "pnl": null
   }
  ],
  "started": "2026-09-08",

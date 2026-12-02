@@ -1,48 +1,48 @@
 📊 MONITOR BOARD — 20:50 UTC
 
 — DC Power / Analog (entry plan)
-  TXN    $295.21     +3.8% · nearest above $299 (+1.3%) · IN Best Zone $280-300
-  ADI    $369.17     +5.2% · nearest above $378 (+2.4%) · IN All-In Zone $360-380
-  VRT    $203.37     +8.3% · nearest above $205 (+0.8%)
-  INTC   $62.45      +5.5% · nearest above $65 (+4.1%)
-  NVTS   $8.36      +12.1% · nearest above $8.55 (+2.3%)
-  ON     $72.20      +5.7% · nearest above $70 (-3.0%)
+  TXN    $286.80     -2.8% · nearest above $299 (+4.3%) · IN Best Zone $280-300
+  ADI    $354.90     -3.9% · nearest below $350 (-1.4%) · below All-In Zone $360-380
+  VRT    $203.97     +0.7% · nearest above $205 (+0.5%)
+  INTC   $61.21      -2.1% · nearest above $65 (+6.2%)
+  NVTS   $8.28       -0.7% · nearest above $8.55 (+3.3%)
+  ON     $70.87      -2.1% · nearest above $70 (-1.2%)
 
 — AI Power (quality + story tier)
-  CEG    $253.57     +5.8% · nearest above $262 (+3.3%)
-  VST    $131.53     +3.7% · nearest above $132 (+0.4%)
-  GEV    $805.85     +3.8% · nearest above $819 (+1.6%)
-  CCJ    $66.69      +1.6% · nearest above $72 (+8.0%)
-  BWXT   $122.59     +2.3% · nearest above $125 (+2.0%)
-  OKLO   $23.35      +7.9% · nearest above $24 (+2.8%)
-  SMR    $3.91       +5.2% · nearest below $3.4 (-13.1%)
-  FCEL   $10.44     +24.9% · nearest above $10.1 (-3.3%)
+  CEG    $261.45     +3.2% · nearest above $262 (+0.2%)
+  VST    $134.55     +2.7% · nearest above $132 (-1.9%)
+  GEV    $820.72     +2.2% · nearest above $819 (-0.2%)
+  CCJ    $67.64      +1.7% · nearest above $72 (+6.4%)
+  BWXT   $127.48     +3.6% · nearest above $125 (-1.9%)
+  OKLO   $23.07      +0.0% · nearest above $24 (+4.0%)
+  SMR    $3.90       +1.4% · nearest below $3.4 (-12.9%)
+  FCEL   $11.10      +7.0% · nearest above $10.1 (-9.0%)
 
 — Drone/UAS (thesis broken — reclaims only)
-  AVAV   $103.02     +2.7% · nearest below $92 (-10.7%)
-  KTOS   $31.20      +1.6% · nearest below $28 (-10.3%)
-  ONDS   $4.36       +6.7% · nearest below $3.9 (-10.4%)
-  RCAT   $2.56      +10.6% · nearest below $1.8 (-29.8%)
+  AVAV   $104.29     +1.3% · nearest below $92 (-11.8%)
+  KTOS   $31.45      +1.2% · nearest below $28 (-11.0%)
+  ONDS   $4.38       +1.6% · nearest below $3.9 (-11.0%)
+  RCAT   $2.52       +0.2% · nearest below $1.8 (-28.7%)
 
 — Turnarounds / Specials
-  HNST   $4.71       +0.3% · nearest below $4.5 (-4.6%) · IN Best/All-In Zone $4-5
-  NBIS   $104.31     +9.4% · nearest above $135 (+29.4%)
-  IREN   $16.01      +7.5% · nearest below $12.5 (-21.9%)
-  WOLF   $22.24     +13.0% · nearest above $23.7 (+6.6%)
-  USAR   $7.38       +9.3% · nearest below $6.5 (-11.9%)
-  CRCL   $49.85      +3.1% · nearest below $49.9 (+0.1%)
-  CLF    $12.57      +4.8% · nearest below $10.5 (-16.5%)
-  CIEN   $297.53     +7.6% · nearest above $288 (-3.2%)
-  NVO    $40.85      -0.7% · nearest above $41 (+0.4%)
-  HIMS   $15.46      +0.2% · nearest below $13.74 (-11.1%)
+  HNST   $4.61       -2.2% · nearest below $4.5 (-2.3%) · IN Best/All-In Zone $4-5
+  NBIS   $103.21     -0.4% · nearest below $73.5 (-28.8%)
+  IREN   $16.29      +3.2% · nearest below $12.5 (-23.3%)
+  WOLF   $21.35      -4.2% · nearest above $23.7 (+11.0%)
+  USAR   $8.33      +14.3% · nearest above $8.3 (-0.4%)
+  CRCL   $50.31      +1.6% · nearest below $49.9 (-0.8%)
+  CLF    $12.15      -3.0% · nearest below $10.5 (-13.6%)
+  CIEN   $294.15     -0.7% · nearest above $288 (-2.1%)
+  NVO    $41.09      +0.7% · nearest above $41 (-0.2%)
+  HIMS   $15.18      -2.1% · nearest below $13.74 (-9.5%)
 
 — Macro hedges
-  GLD    $331.57     -0.2% · nearest below $315 (-5.0%)
-  GDX    $78.44      +0.6% · nearest above $81 (+3.3%)
+  GLD    $335.98     +1.6% · nearest below $315 (-6.2%)
+  GDX    $79.84      +2.2% · nearest above $81 (+1.5%)
 
 — HOLDINGS
-  DRAM   $42.90      +4.8% · 15.5176 sh @ $64.35 → -333 usd (-33.3%) · ▼ $33 · ▼ $30 · ▲ $42.4
-  AMPG   $1.95       +4.6% · 1 sh @ $8.72 → -7 usd (-77.7%) · ▼ $1.64
-  MP     $39.47      +6.3% · 5.9683 sh @ $67.35 → -166 usd (-41.4%) · ▼ $31.9 · ▲ $42.2
-  INTC   $62.45      +5.5% · 1.6867 sh @ $104.34 → -71 usd (-40.1%) · ▼ $52 · ▲ $65
+  DRAM   $42.37      -1.2% · 15.5176 sh @ $64.35 → -341 usd (-34.2%) · ▼ $33 · ▼ $30 · ▲ $42.4
+  AMPG   $1.90       -2.3% · 1 sh @ $8.72 → -7 usd (-78.3%) · ▼ $1.64
+  MP     $41.09      +4.7% · 5.9683 sh @ $67.35 → -157 usd (-39.0%) · ▼ $31.9 · ▲ $42.2
+  INTC   $61.21      -2.1% · 1.6867 sh @ $104.34 → -73 usd (-41.3%) · ▼ $52 · ▲ $65
   TOTAL unrealised: -577 usd
