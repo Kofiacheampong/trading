@@ -1,5 +1,5 @@
 {
- "bankroll": 112.77,
+ "bankroll": 111.76,
  "bets": [
   {
    "event_id": "eb2553d10d63dc912b99f8fd0d675721",
@@ -2019,8 +2019,12 @@
    "entered": "2026-11-26",
    "closing_odds": 1.61,
    "closing_ts": "2026-12-02T15:00:03+00:00",
-   "result": null,
-   "pnl": null
+   "result": "win",
+   "pnl": 0.3,
+   "settled": "2026-12-03",
+   "home_score": 2,
+   "away_score": 1,
+   "clv": -1.24
   },
   {
    "event_id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
@@ -2035,8 +2039,12 @@
    "entered": "2026-11-26",
    "closing_odds": 4.0,
    "closing_ts": "2026-12-02T15:00:03+00:00",
-   "result": null,
-   "pnl": null
+   "result": "loss",
+   "pnl": -2.0,
+   "settled": "2026-12-03",
+   "home_score": 1,
+   "away_score": 1,
+   "clv": 2.5
   },
   {
    "event_id": "10abd18165c999264777913e42c9f96c",
@@ -2051,8 +2059,12 @@
    "entered": "2026-11-26",
    "closing_odds": 1.67,
    "closing_ts": "2026-12-02T15:00:03+00:00",
-   "result": null,
-   "pnl": null
+   "result": "win",
+   "pnl": 0.27,
+   "settled": "2026-12-03",
+   "home_score": 2,
+   "away_score": 0,
+   "clv": -8.38
   },
   {
    "event_id": "9629fcc970336d106d144eaa25cec853",
@@ -2067,8 +2079,12 @@
    "entered": "2026-11-26",
    "closing_odds": 5.9,
    "closing_ts": "2026-12-02T15:00:03+00:00",
-   "result": null,
-   "pnl": null
+   "result": "loss",
+   "pnl": -0.53,
+   "settled": "2026-12-03",
+   "home_score": 2,
+   "away_score": 1,
+   "clv": -18.64
   },
   {
    "event_id": "5f5235df01a384e23ff224101ff175e1",
@@ -2083,8 +2099,12 @@
    "entered": "2026-11-26",
    "closing_odds": 1.95,
    "closing_ts": "2026-12-02T15:00:03+00:00",
-   "result": null,
-   "pnl": null
+   "result": "loss",
+   "pnl": -0.5,
+   "settled": "2026-12-03",
+   "home_score": 1,
+   "away_score": 1,
+   "clv": -7.69
   },
   {
    "event_id": "2198fb9aab762e9e1c8c6af4113a1d31",
@@ -2099,8 +2119,12 @@
    "entered": "2026-11-26",
    "closing_odds": 3.6,
    "closing_ts": "2026-12-02T15:00:03+00:00",
-   "result": null,
-   "pnl": null
+   "result": "loss",
+   "pnl": -0.5,
+   "settled": "2026-12-03",
+   "home_score": 2,
+   "away_score": 1,
+   "clv": 0.0
   },
   {
    "event_id": "0c405290d0f977236962e55ba90c2c04",
@@ -2115,8 +2139,12 @@
    "entered": "2026-11-26",
    "closing_odds": 2.35,
    "closing_ts": "2026-12-02T15:00:03+00:00",
-   "result": null,
-   "pnl": null
+   "result": "win",
+   "pnl": 1.95,
+   "settled": "2026-12-03",
+   "home_score": 2,
+   "away_score": 1,
+   "clv": 6.38
   },
   {
    "event_id": "f45e9062c2f755b977c98d496c22697b",
@@ -2149,8 +2177,8 @@
    "edge": 0.09,
    "stake": 0.5,
    "entered": "2026-11-27",
-   "closing_odds": 3.8,
-   "closing_ts": "2026-12-02T15:00:03+00:00",
+   "closing_odds": 3.7,
+   "closing_ts": "2026-12-03T15:00:02+00:00",
    "result": null,
    "pnl": null
   },
@@ -2166,7 +2194,7 @@
    "stake": 1.36,
    "entered": "2026-11-27",
    "closing_odds": 4.7,
-   "closing_ts": "2026-12-02T15:00:03+00:00",
+   "closing_ts": "2026-12-03T15:00:02+00:00",
    "result": null,
    "pnl": null
   },
@@ -2181,8 +2209,8 @@
    "edge": 0.165,
    "stake": 0.5,
    "entered": "2026-11-30",
-   "closing_odds": 2.1,
-   "closing_ts": "2026-12-02T15:00:03+00:00",
+   "closing_odds": 2.0,
+   "closing_ts": "2026-12-03T15:00:02+00:00",
    "result": null,
    "pnl": null
   },
@@ -2197,8 +2225,8 @@
    "edge": 0.146,
    "stake": 0.5,
    "entered": "2026-11-30",
-   "closing_odds": 1.59,
-   "closing_ts": "2026-12-02T15:00:03+00:00",
+   "closing_odds": 1.62,
+   "closing_ts": "2026-12-03T15:00:02+00:00",
    "result": null,
    "pnl": null
   },
@@ -2213,8 +2241,8 @@
    "edge": 0.047,
    "stake": 0.5,
    "entered": "2026-11-30",
-   "closing_odds": 5.0,
-   "closing_ts": "2026-12-02T15:00:03+00:00",
+   "closing_odds": 4.8,
+   "closing_ts": "2026-12-03T15:00:02+00:00",
    "result": null,
    "pnl": null
   },
@@ -2229,8 +2257,8 @@
    "edge": 0.073,
    "stake": 1.1,
    "entered": "2026-11-30",
-   "closing_odds": 7.0,
-   "closing_ts": "2026-12-02T15:00:03+00:00",
+   "closing_odds": 7.5,
+   "closing_ts": "2026-12-03T15:00:02+00:00",
    "result": null,
    "pnl": null
   },
@@ -2245,8 +2273,8 @@
    "edge": 0.059,
    "stake": 0.5,
    "entered": "2026-11-30",
-   "closing_odds": 4.9,
-   "closing_ts": "2026-12-02T15:00:03+00:00",
+   "closing_odds": 4.6,
+   "closing_ts": "2026-12-03T15:00:02+00:00",
    "result": null,
    "pnl": null
   },
@@ -2261,8 +2289,8 @@
    "edge": 0.175,
    "stake": 2.0,
    "entered": "2026-11-30",
-   "closing_odds": 6.0,
-   "closing_ts": "2026-12-02T15:00:03+00:00",
+   "closing_odds": 5.8,
+   "closing_ts": "2026-12-03T15:00:02+00:00",
    "result": null,
    "pnl": null
   },
@@ -2278,7 +2306,7 @@
    "stake": 0.5,
    "entered": "2026-11-30",
    "closing_odds": 1.42,
-   "closing_ts": "2026-12-02T15:00:03+00:00",
+   "closing_ts": "2026-12-03T15:00:02+00:00",
    "result": null,
    "pnl": null
   },
@@ -2294,7 +2322,7 @@
    "stake": 0.5,
    "entered": "2026-11-30",
    "closing_odds": 2.45,
-   "closing_ts": "2026-12-02T15:00:03+00:00",
+   "closing_ts": "2026-12-03T15:00:02+00:00",
    "result": null,
    "pnl": null
   },
@@ -2309,8 +2337,8 @@
    "edge": 0.067,
    "stake": 0.5,
    "entered": "2026-11-30",
-   "closing_odds": 3.2,
-   "closing_ts": "2026-12-02T15:00:03+00:00",
+   "closing_odds": 3.3,
+   "closing_ts": "2026-12-03T15:00:02+00:00",
    "result": null,
    "pnl": null
   },
@@ -2326,7 +2354,7 @@
    "stake": 0.5,
    "entered": "2026-11-30",
    "closing_odds": 3.0,
-   "closing_ts": "2026-12-02T15:00:03+00:00",
+   "closing_ts": "2026-12-03T15:00:02+00:00",
    "result": null,
    "pnl": null
   },
@@ -2342,7 +2370,7 @@
    "stake": 0.5,
    "entered": "2026-11-30",
    "closing_odds": 2.0,
-   "closing_ts": "2026-12-02T15:00:03+00:00",
+   "closing_ts": "2026-12-03T15:00:02+00:00",
    "result": null,
    "pnl": null
   },
@@ -2357,8 +2385,8 @@
    "edge": 0.069,
    "stake": 0.5,
    "entered": "2026-12-01",
-   "closing_odds": 1.77,
-   "closing_ts": "2026-12-02T15:00:03+00:00",
+   "closing_odds": 1.71,
+   "closing_ts": "2026-12-03T15:00:02+00:00",
    "result": null,
    "pnl": null
   }

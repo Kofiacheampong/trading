@@ -1,7 +1,7 @@
 {
  "Atlanta Hawks": {
   "off": 1.0211,
-  "def": 0.9931
+  "def": 0.9932
  },
  "Boston Celtics": {
   "off": 0.9858,
@@ -33,7 +33,7 @@
  },
  "Detroit Pistons": {
   "off": 0.9961,
-  "def": 0.9596
+  "def": 0.9595
  },
  "Golden State Warriors": {
   "off": 0.9878,
@@ -44,11 +44,11 @@
   "def": 0.9746
  },
  "Indiana Pacers": {
-  "off": 0.987,
+  "off": 0.9871,
   "def": 1.0149
  },
  "Los Angeles Clippers": {
-  "off": 0.9762,
+  "off": 0.9763,
   "def": 1.0211
  },
  "Los Angeles Lakers": {
@@ -56,7 +56,7 @@
   "def": 0.9884
  },
  "Memphis Grizzlies": {
-  "off": 1.0384,
+  "off": 1.0383,
   "def": 0.9825
  },
  "Miami Heat": {
