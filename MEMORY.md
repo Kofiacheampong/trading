@@ -27,19 +27,19 @@
 4. **Momentum Call Scanner** (`trading_sim/momentum_calls.py` + `options_data.py`) — built 8/6/26 from friend's alert system; RSI≥70, Z≥+2.5σ vs 20d, vol≥1.5× (time-corrected), SPY>200MA + VIX<20, 15-DTE ATM/ITM call, confidence≥0.60, exits TP+100%/SL−50%/time-stop 7 DTE. **Added 8/10/26 gates:** ADX(14)≥25 trend-strength, no entries gapped up >3% into sweep, no call straddling next earnings (Yahoo quoteSummary calendarEvents). Cron: 4 sweeps Mon–Fri 9:35/10:05/10:35/11:05 AM ET → Telegram; Thu cutoff 11 AM (no weekend holds); dedupe in state.json `call_flags`. Spec: `trading_sim/MOMENTUM_CALLS_SPEC.md`. KEY FINDING: friend's alerts were stale EOD data (quoted 8/5 close as spot on 8/6 — FSLY gapped −13%, his $26C crushed; stock later recovered to $25.98 on 8/10 Skyfire news — thesis right, timing wrong). We scan live only. Flags paper-trade in the daily sim step (4:15 PM) with TP +100%/SL −50%/time-stop 7 DTE; Saturday report shows CALL FLAGS win rate. Go-live gate (LEVER 3): ≥10 paper flags, win rate ≥55% + avg win/loss ≥1.5 → IBKR $100–150/trade.
 9b. **Fade-the-flag paper sim** (`trading_sim/fade_flags.py`, added 8/16/26) — LEVER 3C. Kofi greenlit after NetPicks 8-Minute Cookbook (Mike Rykse). Takes the OPPOSITE side of every momentum call flag (dated ≥8/16/26, no retro): sells a call credit spread (5% OTM short strike, next strike long, same expiry + time-stop as the flag). Exits: buy back at 50% of credit / cut at 2× credit / time stop / intrinsic at expiry. Gate: ≥10 resolved, WR ≥55%, avg W/L ≥1.5; report shows head-to-head fade vs momentum on matched flags. Tests whether fading overbought extremes beats following them (OR-fade backtest says fades win). Spec: `trading_sim/FADE_FLAGS_SPEC.md`.
 
-## Current Portfolio — verified Nov 21, 2026 (weekly check-in; prices = Fri Nov 20 close)
-**Headline (ALL accounts, incl. Fidelity — Kofi's call 12/1/26): $1,372.65 value vs $2,732.97 cost = −$1,360.32 (−49.8%); −$275.76 on the week.**
-- **DRAM** 15.5176 sh @ $64.35 — $33.36, **−48.2% (−$480.89)**; week −21.3%
-- **MP** 5.9683 sh @ $67.35 — $33.95, **−49.6% (−$199.34)**; week −12.4%
-- **INTC** 12.6867 sh total (1.6867 IBKR + 11 Fidelity) @ $104.34 — $51.28, **−50.9% (−$673.16)**; week −14.0%
-- **AMPG** 1 sh @ $8.72 — $1.79, **−79.5% (−$6.93)**; week −20.4%
-- **IBKR sub-total −$776.66** (value $808.58 vs cost $1,585.24) · **Fidelity sub-total −$583.66** (11 INTC, value $564.08 vs cost $1,147.74)
+## Current Portfolio — verified Dec 5, 2026 (weekly check-in; prices = Fri Dec 4 close)
+**Headline (ALL accounts, incl. Fidelity): $1,636.18 value vs $2,732.97 cost = −$1,096.79 (−40.1%); +$109.46 on the week.**
+- **DRAM** 15.5176 sh @ $64.35 — $655.31, **−34.4% (−$343.25)**; week +12.4% (+$72.31); just under the ▲$42.4 reclaim trigger ($42.23)
+- **MP** 5.9683 sh @ $67.35 — $236.70, **−41.1% (−$165.26)**; week +10.8% (+$22.98)
+- **INTC** 12.6867 sh (1.6867 IBKR + 11 Fidelity) @ $104.34 — $742.30, **−43.9% (−$581.43)**; week +1.9% (+$14.08); biggest dollar drag
+- **AMPG** 1 sh @ $8.72 — $1.87, **−78.6% (−$6.85)**; week +5.1%
+- Week regime: SPY −0.0%, QQQ +0.5%, VIX 21.67 (+17% Friday). Memory/AI rebound Mon–Thu (Micron upgrade 12/3), then Friday chip selloff on an OpenAI revenue report; INTC gave back a +4.2% Thursday pop on Tesla 14A talks.
 - ⚠️ Assumption to verify: Fidelity's 11 INTC sh are carried at the same $104.34 basis as IBKR (IBKR basis confirmed; Fidelity's never checked).
-- Regime that week: AI-trade unwind — SPY −8.6%, QQQ −10.5%, VIX 35.89 (peaked ~40, highest of 2026), S&P + Dow in correction, Nasdaq erased 2026 gains.
 - Cash $744.29 is from the **Aug 14** snapshot — never re-verified; do NOT treat as current.
 - History: **ONDS sold Aug 13, 2026 @ $9.10 → +$100.91 realized (+15.8%)** (81.5526 sh @ $7.85, net $741.10 after $1.03 fees). **MDB sold Aug 3** to fund that entry.
-- Trim candidates if rotating: AMPG (−79.5%), MP (−49.6%). DRAM is the largest dollar drag.
+- Trim candidates if rotating: AMPG (−78.6%), MP (−41.1%). DRAM is still the largest absolute position ($655).
 - Agreed: weekly check-ins Saturday, not day-to-day stress.
+- NOTE (12/5/26): the Nov 21 per-line values in this section were arithmetically wrong (share counts × prices didn't reconcile); corrected here — always recompute value = shares × close.
 - Superseded blocks (Jul 31 2026 and the Aug 14 "verified" snapshot) removed 12/1/26 to stop stale numbers competing with current ones.
 
 ## TWO IBKR ACCOUNTS (structure confirmed Aug 25, 2026; equity figures now stale)
