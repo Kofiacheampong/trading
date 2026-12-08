@@ -4524,6 +4524,49 @@
     "oversold_quality(-76% vs 200ma)",
     "rsi(35)"
    ]
+  },
+  {
+   "ticker": "SMR",
+   "date": "2026-12-08",
+   "price": 3.23,
+   "score": 72.5,
+   "rsi": 31.3,
+   "relvol": 0.78,
+   "vs_200ma": -64.8,
+   "vs_52w_high": -84.9,
+   "flags": [
+    "oversold_quality(-65% vs 200ma)",
+    "rsi(31)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "ONDS",
+   "date": "2026-12-08",
+   "price": 3.95,
+   "score": 65.5,
+   "rsi": 35.8,
+   "relvol": 0.58,
+   "vs_200ma": -52.0,
+   "vs_52w_high": -71.8,
+   "flags": [
+    "oversold_quality(-52% vs 200ma)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "OKLO",
+   "date": "2026-12-08",
+   "price": 19.1,
+   "score": 65.5,
+   "rsi": 37.5,
+   "relvol": 0.97,
+   "vs_200ma": -59.1,
+   "vs_52w_high": -81.9,
+   "flags": [
+    "oversold_quality(-59% vs 200ma)",
+    "near_52w_low"
+   ]
   }
  ],
  "lottery": {
@@ -4911,6 +4954,14 @@
    "side": "long",
    "entry": 7237.75,
    "exit": 7217.75,
+   "reason": "sl",
+   "pnl": -100.0
+  },
+  {
+   "date": "2026-12-08",
+   "side": "long",
+   "entry": 7239.5,
+   "exit": 7219.5,
    "reason": "sl",
    "pnl": -100.0
   }
@@ -6866,6 +6917,34 @@
    "reason": "sma20>sma50 uptrend",
    "s20": 58.0,
    "s50": 56.91
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "LULU",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 104.51,
+   "s50": 102.15
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "KMB",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 108.55,
+   "s50": 105.73
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "ZTS",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 81.87,
+   "s50": 79.17
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "PYPL",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 57.85,
+   "s50": 56.97
   }
  ],
  "value_cache": {
@@ -7862,15 +7941,10 @@
  },
  "fetch_health": {
   "es_5m": {
-   "last_ok": "2026-12-07T21:15:08+00:00",
-   "last_try": "2026-12-07T21:15:08+00:00",
+   "last_ok": "2026-12-08T21:15:07+00:00",
+   "last_try": "2026-12-08T21:15:07+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-11-20T21:15:09+00:00",
-     "ok": true,
-     "note": "193 bars for 2026-11-20"
-    },
     {
      "ts": "2026-11-23T21:15:07+00:00",
      "ok": true,
@@ -7925,19 +7999,19 @@
      "ts": "2026-12-07T21:15:08+00:00",
      "ok": true,
      "note": "195 bars for 2026-12-07"
+    },
+    {
+     "ts": "2026-12-08T21:15:07+00:00",
+     "ok": true,
+     "note": "194 bars for 2026-12-08"
     }
    ]
   },
   "yahoo": {
-   "last_ok": "2026-12-07T21:15:08+00:00",
-   "last_try": "2026-12-07T21:15:08+00:00",
+   "last_ok": "2026-12-08T21:15:07+00:00",
+   "last_try": "2026-12-08T21:15:07+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-11-20T21:15:09+00:00",
-     "ok": true,
-     "note": "ok=12 fail=0"
-    },
     {
      "ts": "2026-11-23T21:15:07+00:00",
      "ok": true,
@@ -7990,6 +8064,11 @@
     },
     {
      "ts": "2026-12-07T21:15:08+00:00",
+     "ok": true,
+     "note": "ok=4 fail=0"
+    },
+    {
+     "ts": "2026-12-08T21:15:07+00:00",
      "ok": true,
      "note": "ok=4 fail=0"
     }

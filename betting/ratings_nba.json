@@ -9,14 +9,14 @@
  },
  "Brooklyn Nets": {
   "off": 0.9853,
-  "def": 1.0408
+  "def": 1.0407
  },
  "Charlotte Hornets": {
   "off": 0.9264,
   "def": 0.988
  },
  "Chicago Bulls": {
-  "off": 1.021,
+  "off": 1.0209,
   "def": 1.0589
  },
  "Cleveland Cavaliers": {
@@ -44,7 +44,7 @@
   "def": 0.9746
  },
  "Indiana Pacers": {
-  "off": 0.9871,
+  "off": 0.9872,
   "def": 1.0149
  },
  "Los Angeles Clippers": {
@@ -61,7 +61,7 @@
  },
  "Miami Heat": {
   "off": 1.0434,
-  "def": 1.0355
+  "def": 1.0356
  },
  "Milwaukee Bucks": {
   "off": 0.9749,
