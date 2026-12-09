@@ -1,82 +1,82 @@
 {
- "VfB Stuttgart": {
-  "attack": 0.987,
-  "defense": 1.004
+ "Porto": {
+  "attack": 1.002,
+  "defense": 0.987
+ },
+ "Club Brugge": {
+  "attack": 0.991,
+  "defense": 1.005
  },
  "Real Madrid": {
+  "attack": 1.002,
+  "defense": 1.002
+ },
+ "Feyenoord": {
+  "attack": 0.989,
+  "defense": 1.007
+ },
+ "Viking FK": {
+  "attack": 0.997,
+  "defense": 1.006
+ },
+ "VfB Stuttgart": {
+  "attack": 0.992,
+  "defense": 1.003
+ },
+ "Inter Milan": {
   "attack": 1.003,
+  "defense": 0.992
+ },
+ "Real Betis": {
+  "attack": 1.003,
+  "defense": 0.987
+ },
+ "Galatasaray": {
+  "attack": 1.008,
+  "defense": 0.991
+ },
+ "LASK": {
+  "attack": 1.002,
+  "defense": 1.001
+ },
+ "Sporting CP": {
+  "attack": 1.002,
   "defense": 1.003
  },
  "Napoli": {
   "attack": 1.005,
-  "defense": 1.003
+  "defense": 1.001
+ },
+ "AEK Athens": {
+  "attack": 1.007,
+  "defense": 1.008
+ },
+ "Borussia Dortmund": {
+  "attack": 1.003,
+  "defense": 1.001
+ },
+ "Barcelona": {
+  "attack": 1.008,
+  "defense": 0.995
+ },
+ "Atletico Madrid": {
+  "attack": 1.002,
+  "defense": 0.993
  },
  "Villarreal": {
   "attack": 1.001,
-  "defense": 1.003
- },
- "Borussia Dortmund": {
-  "attack": 1.005,
   "defense": 1.002
  },
- "Real Betis": {
-  "attack": 1.004,
-  "defense": 0.98
- },
- "Inter Milan": {
-  "attack": 1.004,
-  "defense": 0.987
- },
- "AEK Athens": {
-  "attack": 1.003,
-  "defense": 1.003
- },
- "Atletico Madrid": {
-  "attack": 1.003,
-  "defense": 0.989
- },
- "Lille": {
-  "attack": 1.003,
+ "Slovan Bratislava": {
+  "attack": 0.986,
   "defense": 1.003
  },
  "Paris Saint-Germain": {
-  "attack": 1.003,
+  "attack": 1.001,
+  "defense": 0.998
+ },
+ "Lille": {
+  "attack": 1.002,
   "defense": 1.002
- },
- "Barcelona": {
-  "attack": 1.003,
-  "defense": 1.002
- },
- "Porto": {
-  "attack": 1.003,
-  "defense": 0.98
- },
- "LASK": {
-  "attack": 1.003,
-  "defense": 1.002
- },
- "Galatasaray": {
-  "attack": 1.003,
-  "defense": 0.979
- },
- "Feyenoord": {
-  "attack": 0.979,
-  "defense": 1.003
- },
- "Club Brugge": {
-  "attack": 0.988,
-  "defense": 1.004
- },
- "Slovan Bratislava": {
-  "attack": 0.979,
-  "defense": 1.004
- },
- "Viking FK": {
-  "attack": 0.988,
-  "defense": 1.004
- },
- "Sporting CP": {
-  "attack": 1.003,
-  "defense": 1.004
  }
 }

@@ -4567,6 +4567,49 @@
     "oversold_quality(-59% vs 200ma)",
     "near_52w_low"
    ]
+  },
+  {
+   "ticker": "SMR",
+   "date": "2026-12-09",
+   "price": 3.07,
+   "score": 82.5,
+   "rsi": 29.6,
+   "relvol": 1.36,
+   "vs_200ma": -66.4,
+   "vs_52w_high": -85.5,
+   "flags": [
+    "oversold_quality(-66% vs 200ma)",
+    "rsi(30)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "OKLO",
+   "date": "2026-12-09",
+   "price": 19.71,
+   "score": 65.5,
+   "rsi": 40.0,
+   "relvol": 0.92,
+   "vs_200ma": -57.6,
+   "vs_52w_high": -81.3,
+   "flags": [
+    "oversold_quality(-58% vs 200ma)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "PUSA",
+   "date": "2026-12-09",
+   "price": 1.99,
+   "score": 62.5,
+   "rsi": 61.0,
+   "relvol": 2.23,
+   "vs_200ma": -42.2,
+   "vs_52w_high": -68.9,
+   "flags": [
+    "oversold_quality(-42% vs 200ma)",
+    "breakout(volx2.2)"
+   ]
   }
  ],
  "lottery": {
@@ -6945,6 +6988,34 @@
    "reason": "sma20>sma50 uptrend",
    "s20": 57.85,
    "s50": 56.97
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "LULU",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 103.97,
+   "s50": 102.21
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "KMB",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 108.36,
+   "s50": 105.89
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "ZTS",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 81.92,
+   "s50": 79.43
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "PYPL",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 57.75,
+   "s50": 57.03
   }
  ],
  "value_cache": {
@@ -7941,15 +8012,10 @@
  },
  "fetch_health": {
   "es_5m": {
-   "last_ok": "2026-12-08T21:15:07+00:00",
-   "last_try": "2026-12-08T21:15:07+00:00",
+   "last_ok": "2026-12-09T21:15:07+00:00",
+   "last_try": "2026-12-09T21:15:07+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-11-23T21:15:07+00:00",
-     "ok": true,
-     "note": "195 bars for 2026-11-23"
-    },
     {
      "ts": "2026-11-24T21:15:07+00:00",
      "ok": true,
@@ -8004,19 +8070,19 @@
      "ts": "2026-12-08T21:15:07+00:00",
      "ok": true,
      "note": "194 bars for 2026-12-08"
+    },
+    {
+     "ts": "2026-12-09T21:15:07+00:00",
+     "ok": true,
+     "note": "194 bars for 2026-12-09"
     }
    ]
   },
   "yahoo": {
-   "last_ok": "2026-12-08T21:15:07+00:00",
-   "last_try": "2026-12-08T21:15:07+00:00",
+   "last_ok": "2026-12-09T21:15:07+00:00",
+   "last_try": "2026-12-09T21:15:07+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-11-23T21:15:07+00:00",
-     "ok": true,
-     "note": "ok=5 fail=0"
-    },
     {
      "ts": "2026-11-24T21:15:07+00:00",
      "ok": true,
@@ -8069,6 +8135,11 @@
     },
     {
      "ts": "2026-12-08T21:15:07+00:00",
+     "ok": true,
+     "note": "ok=4 fail=0"
+    },
+    {
+     "ts": "2026-12-09T21:15:07+00:00",
      "ok": true,
      "note": "ok=4 fail=0"
     }

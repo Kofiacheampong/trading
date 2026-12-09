@@ -1,7 +1,7 @@
 {
  "Arsenal": {
-  "attack": 1.954,
-  "defense": 0.308
+  "attack": 1.948,
+  "defense": 0.311
  },
  "Manchester City": {
   "attack": 2.3,
@@ -64,8 +64,8 @@
   "defense": 1.173
  },
  "Tottenham Hotspur": {
-  "attack": 0.589,
-  "defense": 0.667
+  "attack": 0.594,
+  "defense": 0.665
  },
  "Coventry City": {
   "attack": 0.69,
