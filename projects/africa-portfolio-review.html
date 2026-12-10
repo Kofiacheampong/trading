@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>Five Ventures, One Operator, Zero Confirmed Funding</title>
+<meta name="author" content="Jambot">
+<meta name="description" content="Consolidated executive summaries, the factors that actually decide success, and a failure audit of the Ghana project set">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: 'DejaVu Sans', 'Inter', Arial, sans-serif; color: #1c2620; line-height: 1.52; font-size: 9.4pt; }
+
+  @page { size: letter; margin: 16mm 15mm 18mm 15mm;
+    @bottom-left { content: "Africa Project Portfolio Review · Dec 2026"; font-size: 7.5pt; color: #8a938c; }
+    @bottom-right { content: counter(page); font-size: 8pt; color: #0f3d2e; font-weight: 700; }
+  }
+  @page cover { size: letter; margin: 0; background: #0f3d2e;
+    @bottom-left { content: none; } @bottom-right { content: none; }
+  }
+
+  /* ---------- cover ---------- */
+  .cover { page: cover; height: 274mm; background: #0f3d2e; color: #fff;
+           padding: 38mm 22mm 22mm 22mm; position: relative; page-break-after: always; overflow: hidden; }
+  .cover-eyebrow { font-size: 8.5pt; letter-spacing: 0.22em; color: #a7c4b5; font-weight: 700; }
+  .cover-title { font-size: 34pt; line-height: 1.08; font-weight: 800; margin: 18mm 0 0 0;
+                 border: none; padding: 0; color: #fff; letter-spacing: -0.5pt;
+                 page-break-before: avoid; }
+  .cover-rule { width: 46mm; height: 2.2mm; background: #d97706; margin: 9mm 0 9mm 0; }
+  .cover-sub { font-size: 13.5pt; line-height: 1.45; color: #e7efe9; margin: 0; max-width: 148mm; }
+  .cover-meta { position: absolute; bottom: 34mm; left: 22mm; right: 22mm;
+                border-top: 1px solid #3d6b56; padding-top: 7mm; font-size: 10pt; color: #d7e5dc; }
+  .cover-meta div { margin: 2mm 0; }
+  .cover-meta .muted { color: #9db8a9; font-size: 9pt; }
+  .cover-foot { position: absolute; bottom: 16mm; left: 22mm; font-size: 8pt;
+                letter-spacing: 0.12em; color: #7fa38f; text-transform: uppercase; }
+
+  /* ---------- toc ---------- */
+  .toc { }
+  .toc-title { font-size: 16pt; font-weight: 800; color: #0f3d2e; margin: 0 0 8mm 0;
+               border-bottom: 2px solid #d97706; padding-bottom: 3mm; }
+  .toc ol { list-style: none; padding: 0; margin: 0; }
+  .toc li { border-bottom: 1px dotted #cdd6d0; padding: 3.2mm 0; font-size: 10pt; }
+  .toc a { color: #1c2620; text-decoration: none; }
+  .toc a::after { content: target-counter(attr(href), page); float: right; font-weight: 700; color: #0f3d2e; }
+
+  /* ---------- body ---------- */
+  h1 { font-size: 18.5pt; font-weight: 800; color: #0f3d2e; margin: 0 0 5mm 0;
+       padding-bottom: 2.5mm; border-bottom: 2.5px solid #d97706;
+       page-break-before: always; page-break-after: avoid; }
+  h2 { font-size: 12.5pt; font-weight: 800; color: #14533d; margin: 7mm 0 2.5mm 0;
+       page-break-after: avoid; }
+  h3 { font-size: 10.6pt; font-weight: 700; color: #1c2620; margin: 5mm 0 2mm 0; page-break-after: avoid; }
+  h4 { font-size: 9.6pt; font-weight: 700; margin: 4mm 0 1.5mm 0; }
+  p { margin: 0 0 2.4mm 0; text-align: left; }
+  strong { color: #0b1712; }
+
+  table { width: 100%; border-collapse: collapse; margin: 2.5mm 0 5mm 0; font-size: 8.4pt;
+          page-break-inside: auto; }
+  thead { display: table-header-group; }
+  tr { page-break-inside: avoid; }
+  th { background: #eef4f0; border: 1px solid #cfdcd4; padding: 2.2mm 2.4mm;
+       text-align: left; font-weight: 700; color: #0f3d2e; font-size: 8.2pt; }
+  td { border: 1px solid #dde5e0; padding: 1.9mm 2.4mm; vertical-align: top; }
+  tbody tr:nth-child(even) td { background: #fafbfa; }
+
+  ul, ol { margin: 1.5mm 0 3mm 0; padding-left: 5.5mm; }
+  li { margin: 0.9mm 0; }
+
+  code { background: #f1f4f2; padding: 0.3mm 1.2mm; border-radius: 1mm;
+         font-family: 'DejaVu Sans Mono', monospace; font-size: 8.3pt; color: #22473a; }
+  td code { word-break: break-all; }
+  pre { background: #f6f8f7; border: 1px solid #dde5e0; border-radius: 1.5mm;
+        padding: 3mm; font-size: 8pt; page-break-inside: avoid; }
+  pre code { background: none; padding: 0; }
+  hr { border: none; border-top: 1px solid #dde5e0; margin: 5mm 0; }
+
+  blockquote { border-left: 3px solid #d97706; background: #fffbf2; margin: 3mm 0;
+               padding: 2.5mm 4mm; color: #3f3f46; page-break-inside: avoid; }
+  blockquote p { margin: 1mm 0; }
+
+  /* ---------- callouts ---------- */
+  .fail { background: #fdf3f3; border: 1px solid #f3c9c9; border-left: 4.5px solid #b91c1c;
+          padding: 3.2mm 4.5mm 3.2mm 4.5mm; margin: 4mm 0 5mm 0; page-break-inside: auto; }
+  .fail .callout-label { font-size: 7.4pt; letter-spacing: 0.16em; text-transform: uppercase;
+                         color: #991b1b; font-weight: 800; margin-bottom: 1.8mm; }
+  .fail p, .fail li { color: #4a0f0f; }
+  .fail strong { color: #7f1d1d; }
+  .fail ul { margin: 1mm 0 0 0; }
+
+  .fix { background: #f0faf4; border: 1px solid #c6e6d4; border-left: 4.5px solid #047857;
+         padding: 3.2mm 4.5mm; margin: 3mm 0 5mm 0; page-break-inside: avoid; }
+  .fix .callout-label { font-size: 7.4pt; letter-spacing: 0.16em; text-transform: uppercase;
+                        color: #065f46; font-weight: 800; margin-bottom: 1.8mm; }
+  .fix p { margin: 0; }
+  .fix strong { color: #064e3b; }
+
+  .note { background: #f4f6f9; border-left: 3px solid #64748b; padding: 2.5mm 4mm; margin: 3mm 0; }
+</style></head>
+<body>
+
+<section class="cover">
+  <div class="cover-eyebrow">AFRICA PROJECT PORTFOLIO · DECEMBER 2026</div>
+  <h1 class="cover-title">Five Ventures, One Operator, Zero Confirmed Funding</h1>
+  <div class="cover-rule"></div>
+  <p class="cover-sub">Consolidated executive summaries, the factors that actually decide success, and a failure audit of the Ghana project set</p>
+  <div class="cover-meta">
+    <div>Prepared for Kofi</div>
+    <div>Poultry · Goat · Computer Literacy · Eco Farmstay · Ginger</div>
+    <div class="muted">Source-based review · All figures traced to workspace documents</div>
+  </div>
+  <div class="cover-foot">Confidential · Internal decision document</div>
+</section>
+
+<section class="toc">
+  <h2 class="toc-title">Contents</h2>
+  <ol><li><a href="#sec-1-bottom-line-up-front">Bottom Line Up Front</a></li>
+<li><a href="#sec-2-how-this-review-was-done">How This Review Was Done</a></li>
+<li><a href="#sec-3-poultry-farm-2-000-to-4-000-birds">Poultry Farm — 2,000 to 4,000 Birds</a></li>
+<li><a href="#sec-4-goat-farm-boer-breeding-and-meat-nsawam">Goat Farm — Boer Breeding and Meat, Nsawam</a></li>
+<li><a href="#sec-5-rural-computer-literacy-foundation">Rural Computer Literacy Foundation</a></li>
+<li><a href="#sec-6-tapa-abotoase-eco-farmstay">Tapa Abotoase Eco Farmstay</a></li>
+<li><a href="#sec-7-ghana-ginger">Ghana Ginger</a></li>
+<li><a href="#sec-8-cross-portfolio-failure-patterns">Cross-Portfolio Failure Patterns</a></li>
+<li><a href="#sec-9-recommended-sequence">Recommended Sequence</a></li>
+<li><a href="#sec-10-90-day-action-plan">90-Day Action Plan</a></li>
+<li><a href="#sec-11-what-would-change-this-verdict">What Would Change This Verdict</a></li>
+<li><a href="#sec-appendix-a-source-documents-reviewed">Appendix A — Source Documents Reviewed</a></li>
+<li><a href="#sec-appendix-b-verification-checklist">Appendix B — Verification Checklist</a></li>
+<li><a href="#sec-appendix-c-assumptions-and-limitations">Appendix C — Assumptions and Limitations</a></li></ol>
+</section>
+<h1 id="sec-1-bottom-line-up-front">1. Bottom Line Up Front</h1>
+<p>You have five Africa ventures on paper. Together they ask for roughly <strong>GHS 0.85–1.7 million (about $70–140K)</strong>. Your verified liquid capital is <strong>under $2,500</strong>. No lender, grant, or investor is committed. No on-site operator is named in any plan. And the same 3-acre plot is claimed as the site and collateral for two different businesses.</p>
+<p>Individually, two ideas are genuinely worth piloting. As a portfolio, this is not yet investable — and three of the five fail on facts you can verify this week, before spending another cedi.</p>
+<div class="fail"><div class="callout-label">Glaring points of failure</div><p><strong>The five failures that matter most, in one place</strong></p>
+<ul>
+<li><strong>No operator on the ground.</strong> Every project depends on someone in the United States. Not one plan names a manager, a salary, an equity split, or a KPI. Distance plus no local accountability is how capital leaks.</li>
+<li><strong>One plot, two balance sheets.</strong> Poultry uses the 3 acres as loan collateral; the goat plan uses the same 3 acres as its site. No title, survey, receipt, or coordinates exist in the file.</li>
+<li><strong>The capital stack is imaginary.</strong> Combined asks of $70–140K against less than $2,500 liquid. This is not a funding gap; it is a different order of magnitude.</li>
+<li><strong>The numbers contradict each other.</strong> Poultry has four different capital figures and two different Year-1 revenue figures. The foundation has three beneficiary counts. The farmstay has two cumulative capex figures.</li>
+<li><strong>No kill criteria.</strong> No document says what result would make you stop. Without that, every project continues by default and consumes attention forever.</li>
+</ul></div>
+<h2>Portfolio at a glance</h2>
+<table><thead><tr><th>#</th><th>Project</th><th>Location</th><th>Capital ask</th><th>Current stage</th><th>Verdict</th></tr></thead><tbody><tr><td>1</td><td>Commercial poultry, 2,000 → 4,000 birds</td><td>Ghana (location still a placeholder)</td><td>GHS 305K–533K</td><td>Plan only; land claim unverified</td><td><strong>RED — do not fund as written</strong></td></tr><tr><td>2</td><td>Boer goat breeding &amp; meat</td><td>Nsawam, Eastern Region</td><td>GHS 22K–34K</td><td>Plan only; land claim shared</td><td><strong>AMBER — smallest viable pilot</strong></td></tr><tr><td>3</td><td>Rural computer literacy foundation</td><td>Rural Ghana (region TBD)</td><td>GHS 830K for 3 centers; GHS 300–350K Phase 1</td><td>Not registered; no board seated</td><td><strong>RED as a grant ask; AMBER as a sub-GHS 50K pilot</strong></td></tr><tr><td>4</td><td>Tapa Abotoase eco farmstay</td><td>Oti Region, Volta Lake</td><td>$17K–22K Phase 1</td><td>Phase 0 stalled since June 2026</td><td><strong>RED — park it</strong></td></tr><tr><td>5</td><td>Ghana ginger</td><td>Volta Region (unconfirmed)</td><td>GHS 23K–40K per acre</td><td>Feasibility sketch only</td><td><strong>AMBER/GREEN — best economics, needs a 0.5-acre trial</strong></td></tr></tbody></table>
+<h2>Readiness scorecard</h2>
+<p>Ratings reflect what is documented, not what is possible.</p>
+<table><thead><tr><th>Project</th><th>Capital realism</th><th>Land / title</th><th>On-site operator</th><th>Demand proof</th><th>Internal consistency</th><th>Overall</th></tr></thead><tbody><tr><td>Poultry</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td><td><strong>Not ready</strong></td></tr><tr><td>Goat</td><td>Medium</td><td>Low</td><td>Low</td><td>Medium</td><td>Medium</td><td><strong>Pilot-ready if land is real</strong></td></tr><tr><td>Foundation</td><td>Low</td><td>n/a</td><td>Low</td><td>Medium</td><td>Low</td><td><strong>Not ready</strong></td></tr><tr><td>Farmstay</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td><td><strong>Not ready</strong></td></tr><tr><td>Ginger</td><td>Medium</td><td>Low</td><td>Low</td><td>Medium–High</td><td>High</td><td><strong>Best pilot candidate</strong></td></tr></tbody></table>
+<h1 id="sec-2-how-this-review-was-done">2. How This Review Was Done</h1>
+<p>I read every Africa document in the workspace, including the variants filed under <code>business-ideas-2026-11-20/</code>, and cross-checked the numbers between versions. Where a document already carried a <code>VERIFY BEFORE USE</code> warning, I treated that warning as evidence, not as a footnote.</p>
+<p>The test applied to each project:</p>
+<ol>
+<li><strong>Capital</strong> — does the ask match any realistic source of money?</li>
+<li><strong>Land</strong> — is ownership documented, or only asserted in prose?</li>
+<li><strong>Operator</strong> — is there a named person on the ground with authority and accountability?</li>
+<li><strong>Demand</strong> — are there buyers, letters of intent, or pre-sales, or only market-size statistics?</li>
+<li><strong>Consistency</strong> — do the numbers agree across the documents a lender or funder would read?</li>
+<li><strong>Pilot discipline</strong> — does the plan prove one unit before scaling?</li>
+</ol>
+<p>Limitations: this is a desk review. I did not re-verify external market statistics, visit sites, or obtain current quotes. Figures are quoted as found in the source documents; unverified external claims are flagged. This is a decision document, not investment advice.</p>
+<h1 id="sec-3-poultry-farm-2-000-to-4-000-birds">3. Poultry Farm — 2,000 to 4,000 Birds</h1>
+<h2>Snapshot</h2>
+<table><thead><tr><th>Item</th><th>Detail</th></tr></thead><tbody><tr><td>Concept</td><td>Commercial broiler operation, deep litter, phased 2,000 → 3,000 → 4,000 birds in 6 months</td></tr><tr><td>Location</td><td>Ghana — <strong>still a bracketed placeholder</strong> in the business plan</td></tr><tr><td>Capital required</td><td>GHS 305K–450K (next-steps doc); GHS 442K–533K (same doc, later table); GHS 350K–450K (loan package); GHS 318K–406K (startup plan)</td></tr><tr><td>Projected Year 1 revenue</td><td>GHS 650K–750K in one doc; GHS 1.17M in another</td></tr><tr><td>Projected Year 1 net</td><td>GHS 120K–130K in one doc; GHS 175K after tax in another</td></tr><tr><td>Claimed ROI</td><td>25–45% annually; positive cash flow by Month 4</td></tr><tr><td>Collateral</td><td>3 acres, "already purchased" — no title on file</td></tr></tbody></table>
+<h2>Executive summary</h2>
+<p>This is the most developed plan in the set and the most expensive. It proposes building a 250 m² deep-litter house, stocking 2,000 day-old chicks, and expanding to 4,000 birds within six months across three overlapping batches. The economics hinge on buying chicks at GHS 18, selling live birds at GHS 95–105, holding mortality under 5%, and achieving a feed conversion ratio of 1.5–1.6. On those assumptions the plan projects GHS 120K–175K of Year-1 net profit and a 25–45% return.</p>
+<p>The operational design is sound in outline — vaccination schedule, biosecurity, batch separation, record-keeping. The financial design is not. The plan cannot decide how much it costs, how much it earns, or how it repays debt, and the land it pledges as collateral is not documented.</p>
+<h2>The factors that actually decide success</h2>
+<ol>
+<li><strong>Feed cost and feed conversion.</strong> Feed is 60–70% of production cost. A 10% miss on FCR wipes out most of the projected margin.</li>
+<li><strong>First-cycle mortality.</strong> The plan assumes 95% survival. Its own target is under 5% mortality; Ghanaian industry averages run 5–8%. A first-time operator should underwrite worse, not better.</li>
+<li><strong>Buyers before birds.</strong> 3,800 birds must clear the farm in 7–10 days at maturity. Every day of holding adds feed cost and cuts weight value.</li>
+<li><strong>Working capital through three batches.</strong> Money goes out for chicks and feed weeks before the first sale. The plan needs a genuine cash buffer, not a projected one.</li>
+<li><strong>Water, power, and access.</strong> A borehole, reliable power, and an all-weather road are preconditions. None is quoted or confirmed.</li>
+<li><strong>Biosecurity discipline.</strong> One Newcastle or Gumboro breach in an area with backyard flocks can end the cycle.</li>
+</ol>
+<div class="fail"><div class="callout-label">Glaring points of failure</div><p><strong>Glaring points of failure</strong></p>
+<ul>
+<li><strong>The land is not documented, and it is double-pledged.</strong> The poultry plan says 3 acres are "already purchased"; the goat plan says the same 3 acres were "PURCHASED @ GHS 5,000." No title, survey, receipt, coordinates, or photograph exists. A bank will either reject the collateral or treat the application as misrepresentation.</li>
+<li><strong>Four different capital numbers.</strong> GHS 318K–406K, GHS 350K–400K, GHS 305K–450K, and GHS 442K–533K all appear as "the" requirement. A lender reading the file sees four plans, not one.</li>
+<li><strong>Two different revenue and profit figures.</strong> Year 1 is either GHS 650K–750K revenue and GHS 120K–130K net, or GHS 1.17M revenue and GHS 175K net. Both cannot be true.</li>
+<li><strong>Debt service does not cover the claim.</strong> GHS 350K–450K at 18–24% costs roughly GHS 84K–108K per year in principal and interest. Against GHS 120K–130K of net profit, debt-service coverage is about <strong>1.1–1.5x</strong>, not the <strong>2.5x</strong> the loan package claims. One weak cycle means default, and the collateral is the disputed land.</li>
+<li><strong>The feed budget is short by 20–30%.</strong> 2,000 birds reaching 2.8–3.2 kg at an FCR of 1.5–1.6 need roughly 8.4–9.0 tonnes of feed. The plan budgets 140 bags — 7.0 tonnes. That is enough for about 1,400–1,650 birds, not 2,000, and it is the largest cost line in the model.</li>
+<li><strong>The scale-up breaks its own rules.</strong> A 250 m² house expanded by 50% to hold 4,000 birds works out to about 10.7 birds/m², above the plan's own 10 birds/m² standard. Three overlapping batches are started before a single cycle is completed — the exact opposite of the plan's own "prove the model first" advice.</li>
+<li><strong>Demand is assumed, not sold.</strong> There are no signed buyers, no letters of intent, and no discussion of the price ceiling set by imported frozen chicken.</li>
+<li><strong>No named manager, site, permits, or utility quotes.</strong> EPA permit, building permit, borehole yield, and power connection are all unpriced.</li>
+</ul></div>
+<div class="fix"><div class="callout-label">What would make it investable</div><p><strong>What would make it investable</strong></p>
+<p>Start at <strong>300–500 birds</strong> on land you can prove you own, run one full cycle, and pre-sell the output before the chicks arrive. Publish one financial model with a dated exchange rate, one set of survival and price assumptions, and a sensitivity table at −20% price and +20% feed. Only then does a 2,000-bird build become a conversation.</p></div>
+<h1 id="sec-4-goat-farm-boer-breeding-and-meat-nsawam">4. Goat Farm — Boer Breeding and Meat, Nsawam</h1>
+<h2>Snapshot</h2>
+<table><thead><tr><th>Item</th><th>Detail</th></tr></thead><tbody><tr><td>Concept</td><td>Boer goat breeding and meat production, semi-intensive, 1 buck + 4 does</td></tr><tr><td>Location</td><td>Nsawam, Eastern Region</td></tr><tr><td>Land</td><td>3 acres, claimed purchased at GHS 5,000</td></tr><tr><td>Startup cost</td><td>GHS 22,400–33,600 (about $1,800–2,700)</td></tr><tr><td>Revenue projection</td><td>Year 1: GHS 2K–5K; Year 2: GHS 12K–25K; Year 3: GHS 24K–50K</td></tr><tr><td>Claimed return</td><td>100%+ by end of Year 3</td></tr><tr><td>Breakeven</td><td>Month 14–18</td></tr></tbody></table>
+<h2>Executive summary</h2>
+<p>The cheapest real business in the portfolio and the only one that could be self-funded as a genuine pilot. The thesis is sound: local goats are small and slow, Boer genetics reach market weight roughly twice as fast with three times the meat, and formal commercial goat farming is rare in Ghana. Demand is cultural and recurring — ceremonies, Eid, Christmas, restaurants — and Ghana imports $5.44M of sheep and goat meat a year.</p>
+<p>The plan is practical on husbandry: fencing, raised shelter, browse planting, deworming, PPR vaccination, record-keeping. Its weaknesses are the herd model, the price assumptions, and the same unresolved land question that affects poultry.</p>
+<h2>The factors that actually decide success</h2>
+<ol>
+<li><strong>Stock quality.</strong> Buying cheap, unverified Boer crosses destroys the entire thesis. Visit the breeder, inspect the animals, and pay for genetics.</li>
+<li><strong>Disease control.</strong> PPR and internal parasites are the two killers. A named vet and a vaccination calendar are non-negotiable.</li>
+<li><strong>Feed and browse.</strong> The 3 acres must actually carry browse. Moringa, leucaena, and gliricidia should be planted before the goats arrive.</li>
+<li><strong>Retaining female replacements.</strong> Growth only compounds if you keep doe kids. Selling every kid keeps the herd flat.</li>
+<li><strong>Sales channel.</strong> Butchers, chop bars, and ceremony buyers pay best. Middlemen take the margin the plan is counting on.</li>
+<li><strong>Theft and security.</strong> Rated low-likelihood, high-impact — but in rural Ghana it is a recurring, practical risk.</li>
+</ol>
+<div class="fail"><div class="callout-label">Glaring points of failure</div><p><strong>Glaring points of failure</strong></p>
+<ul>
+<li><strong>The land claim is prose only and shared with poultry.</strong> Same 3 acres, same GHS 5,000, no title. If the plot belongs to the poultry loan, the goat farm has no site.</li>
+<li><strong>The herd model does not reconcile.</strong> Four does produce 6–8 kids in Year 1, 2–4 are sold, and the herd ends at 9–11. Year 2 then resets "starting does" to <strong>4</strong> and never retains female replacements. Either the growth is understated or the sales are overstated — the plan cannot be both.</li>
+<li><strong>The first sale arrives later than the plan says.</strong> Breeding at Month 3, a five-month gestation, and sale at 8–10 months of age puts the first real sale at <strong>Month 16–18</strong>, not inside Year 1.</li>
+<li><strong>Breakeven math is optimistic.</strong> Recovering GHS 22K–34K by selling 6–8 goats only works at the top of the price range (GHS 3,000+). At GHS 1,500 per animal, 6–8 goats returns GHS 9K–12K — less than half the startup cost.</li>
+<li><strong>The headline market statistic is wrong by an order of magnitude.</strong> The doc quotes a "$248B global goat meat market" alongside its own "$8.7B goat farming market." The document itself flags the contradiction. Never put that number in front of a lender.</li>
+<li><strong>Breeding-stock revenue has no identified buyers.</strong> Selling does at GHS 2,000–3,500 is a relationship market, not a listed market. The plan counts the revenue without naming a single farm.</li>
+<li><strong>No vet, no vaccine source, no caretaker.</strong> Five goats managed from another continent is five dead goats.</li>
+</ul></div>
+<div class="fix"><div class="callout-label">What would make it investable</div><p><strong>What would make it investable</strong></p>
+<p>Treat it as a <strong>5-head, 18-month pilot</strong>, not a business plan. Confirm the land is yours, name a resident caretaker, contract a vet, and measure three things: mortality, kidding rate, and actual sale price. If mortality stays under 10% and you get 1.5+ kids per doe, expand. Budget GHS 22K–34K and expect no meaningful revenue before Month 16.</p></div>
+<h1 id="sec-5-rural-computer-literacy-foundation">5. Rural Computer Literacy Foundation</h1>
+<h2>Snapshot</h2>
+<table><thead><tr><th>Item</th><th>Detail</th></tr></thead><tbody><tr><td>Concept</td><td>Non-profit digital-skills training centers in rural Ghana</td></tr><tr><td>Structure</td><td>Company Limited by Guarantee (recommended)</td></tr><tr><td>Beneficiary target</td><td><strong>500</strong> (MTN proposal), <strong>1,000</strong> (plan), <strong>500–1,000</strong> (plan), <strong>1,500</strong> (Mastercard proposal)</td></tr><tr><td>Capital ask</td><td>GHS 830K for 3 centers; GHS 300–350K Phase 1</td></tr><tr><td>Grant asks on file</td><td>GHS 750K (Mastercard) + GHS 250K (MTN) = GHS 1.0M</td></tr><tr><td>Claimed pipeline</td><td>"GHS 1.85–2.0M" — not supported by the files</td></tr><tr><td>Stage</td><td>Not registered; no board seated; no center</td></tr></tbody></table>
+<h2>Executive summary</h2>
+<p>The strongest social-impact story and the weakest organizational reality. The need is real: rural digital literacy is low, youth unemployment is high, and MTN Foundation's education and digital-inclusion priorities are a direct fit. The curriculum design is thoughtful, with four levels and an agriculture-technology track that links to the farm.</p>
+<p>But the foundation does not yet exist. The plan asks a funder to underwrite GHS 750K for an entity with no registration, no audited accounts, no board, no track record, and three different beneficiary counts. That is not a due-diligence gap; it is a disqualifier for the grants being targeted.</p>
+<h2>The factors that actually decide success</h2>
+<ol>
+<li><strong>Registration and a clean two-year record.</strong> MTN prefers two years of operation and asks for audited statements. Mastercard-sized grants expect institutional capacity.</li>
+<li><strong>Grant timing versus payroll.</strong> Grant cycles run 5–6 months. Salaries start in Month 3. The cash gap is structural, not incidental.</li>
+<li><strong>Cost per student.</strong> GHS 170K–240K of equipment per center only works at high utilization. Empty seats are pure burn.</li>
+<li><strong>Completion and placement.</strong> Completion is measurable; job placement requires employer partners signed before the promise is made.</li>
+<li><strong>Connectivity and power.</strong> Rural fiber is limited; Starlink and generators add GHS 1K–2K per month per site.</li>
+<li><strong>Community ownership.</strong> Free space, local staffing, and chief/assembly support are what separate a center that survives from one that closes.</li>
+</ol>
+<div class="fail"><div class="callout-label">Glaring points of failure</div><p><strong>Glaring points of failure</strong></p>
+<ul>
+<li><strong>The applicant entity does not exist.</strong> No registration, no tax-exempt status, no board, no bank account, no financial statements. Every institutional funder in the target list requires at least the first four.</li>
+<li><strong>Beneficiary numbers contradict across the proposal set.</strong> 500, 1,000, 500–1,000, and 1,500 all appear. Funders cross-check documents; this alone fails due diligence.</li>
+<li><strong>The pipeline is overstated roughly twofold.</strong> The plan claims a "GHS 1.85–2.0M pipeline," but only two proposals exist: GHS 750K and GHS 250K. A pipeline is not a wish list.</li>
+<li><strong>Year 1 shows a surplus only because grants arrive on schedule.</strong> Of GHS 445K of Year-1 revenue, GHS 350K is grants, corporate partnerships, and donations. Staff salaries of GHS 180K begin in Month 3; the first grant realistically lands in Month 6–8. The organization is insolvent before its first cheque.</li>
+<li><strong>Equipment budgets do not reconcile.</strong> The plan prices a center at GHS 170K–240K; the MTN proposal asks GHS 118.5K for equipment for one center. These are different projects wearing the same name.</li>
+<li><strong>50–55% job placement is promised with zero employer partners.</strong> In rural districts, that outcome needs signed hiring commitments, not a target line.</li>
+<li><strong>The "70–80% confidence" claim is not evidence.</strong> It is the most dangerous sentence in the document because it invites you to skip the registration work.</li>
+</ul></div>
+<div class="fix"><div class="callout-label">What would make it investable</div><p><strong>What would make it fundable</strong></p>
+<p>Register the entity, seat a board, and run <strong>one mobile or school-partner classroom for under GHS 50K</strong>. Train 100 people, document completion and placement, and produce six months of clean books. Then apply to MTN's small-grant window with real outcomes. Do not lead with GHS 750K.</p></div>
+<h1 id="sec-6-tapa-abotoase-eco-farmstay">6. Tapa Abotoase Eco Farmstay</h1>
+<h2>Snapshot</h2>
+<table><thead><tr><th>Item</th><th>Detail</th></tr></thead><tbody><tr><td>Concept</td><td>Mud-brick eco cabins, working farm, biogas kitchen, Lake Volta waterfront</td></tr><tr><td>Location</td><td>Tapa Abotoase, Biakoye District, Oti Region</td></tr><tr><td>Phase 1 capital</td><td>$17K–22K</td></tr><tr><td>Claimed total to self-sustaining</td><td>"$17K–22K" — contradicted by the phase table</td></tr><tr><td>Phase 0 status</td><td>All tasks still pending; scouting brief sent to a relative, no results</td></tr><tr><td>Revenue model</td><td>1 cabin Year 1; 3 cabins Year 2; 5 cabins by Year 5</td></tr><tr><td>Occupancy assumption</td><td>60% at $50–80 per night</td></tr></tbody></table>
+<h2>Executive summary</h2>
+<p>The most distinctive concept in the portfolio and the one with the least evidence behind it. A closed-loop eco farmstay on Lake Volta — compressed-earth-block cabins, solar, biogas, farm-to-table meals, Ewe cultural programming — is a genuine differentiator in a Ghana hospitality market dominated by concrete hotels. The phased design is sensible, and the capital requirement for one cabin is modest by Western standards.</p>
+<p>But six months after the plan was written, Phase 0 has produced nothing: no plot, no photograph, no price, no title, no chief conversation. The document is a mood board with a budget, not a project.</p>
+<h2>The factors that actually decide success</h2>
+<ol>
+<li><strong>Land title and chief relations.</strong> This is the number-one killer of Ghana land projects. Without a clean, documented title, nothing else matters.</li>
+<li><strong>Year-round road access.</strong> A lakefront plot that is impassable in the rainy season has a five-month operating year.</li>
+<li><strong>Occupancy, not room rate.</strong> $50–80 per night is irrelevant if the cabin sits empty. Demand must be tested before it is built.</li>
+<li><strong>A local operator.</strong> Construction, hospitality, farming, biogas, and solar are five jobs. Someone must own them on site.</li>
+<li><strong>Capex control.</strong> Borehole, CEB press, solar, biogas, and furnishings are all quoted as ranges, not contracts.</li>
+<li><strong>Guest acquisition.</strong> A remote Oti Region cabin needs an audience before it needs a roof. Instagram followers are cheaper than empty rooms.</li>
+</ol>
+<div class="fail"><div class="callout-label">Glaring points of failure</div><p><strong>Glaring points of failure</strong></p>
+<ul>
+<li><strong>Phase 0 has not moved in six months.</strong> Every task in the feasibility phase is still marked pending. There is no plot, no photo, no land price, and no title. The plan has not started.</li>
+<li><strong>The headline capital figure understates the commitment by 3–4x.</strong> Phase 1 is $17K–22K, but Phase 2 adds $15K–18K, Phase 3 adds $10K–15K, and Phase 4 adds $15K–20K. Cumulative capital is <strong>$57K–75K</strong>, not $17K–22K.</li>
+<li><strong>60% occupancy is the assumption everything rests on.</strong> A brand-new, remote, unmarketed lakeside cabin in Oti Region will not run at 60% in Year 1. There are no comps, no pre-bookings, and no demand test in the file.</li>
+<li><strong>The revenue math contradicts its own text.</strong> Three cabins at $50–80, 60% occupancy, 30 days is $2.7K–4.3K per month ($32K–52K per year). Phase 3 claims $50K–70K; Phase 4 claims $80K–120K against its own $5K–8K per month ($60K–96K).</li>
+<li><strong>No operator in Ghana.</strong> Kofi is in the United States. There is no manager, no construction supervisor, and no hospitality lead named.</li>
+<li><strong>Land title disputes are rated "Medium" likelihood and then left there.</strong> That is the risk that ends the project, and the mitigation is a single line: "work with chief, get all docs, lawyer."</li>
+<li><strong>The farm, biogas, solar, and hospitality components are four businesses.</strong> Each has its own failure mode. The plan treats them as one build.</li>
+</ul></div>
+<div class="fix"><div class="callout-label">What would make it investable</div><p><strong>What would make it investable</strong></p>
+<p>Close Phase 0 first: a titled plot, photographed in both dry and rainy season, with a confirmed price and a named local manager. Then build <strong>one cabin</strong>, not three, and test 12 months of bookings before Phase 2. If occupancy clears 40% in Year 1, the model has evidence. If not, you have lost one cabin's capex instead of five.</p></div>
+<h1 id="sec-7-ghana-ginger">7. Ghana Ginger</h1>
+<h2>Snapshot</h2>
+<table><thead><tr><th>Item</th><th>Detail</th></tr></thead><tbody><tr><td>Concept</td><td>1-acre ginger pilot, fresh sales first, dried/powder processing in Season 2</td></tr><tr><td>Market condition</td><td>National shortage driven by bacterial wilt and fusarium</td></tr><tr><td>Input cost</td><td>GHC 23K–40K per acre, of which seed is GHC 12K–25K</td></tr><tr><td>Yield assumption</td><td>5–8 tonnes per acre</td></tr><tr><td>Revenue assumption</td><td>GHC 50K–100K per acre at shortage prices</td></tr><tr><td>Net projection</td><td>GHC 20K–60K per acre</td></tr><tr><td>Stage</td><td>Sector scan and unit economics; no land, no seed source, no buyers</td></tr></tbody></table>
+<h2>Executive summary</h2>
+<p>The best-constructed document in the set. It is honest about risk, explicit about the failure mode, and built around a real, current market dislocation: Ghana is short of ginger because disease has wiped out fields, and processors are paying import prices for a crop that grows locally. The unit economics are the most attractive in the portfolio, and the phased approach — fresh sales first, drying and grinding second — is the right sequence.</p>
+<p>It is also the only plan that openly says the shortage is the opportunity and the risk in the same breath. That honesty is why it deserves a trial. It is not yet a business: there is no secured land, no certified seed source, and no buyer conversation on record.</p>
+<h2>The factors that actually decide success</h2>
+<ol>
+<li><strong>Clean, certified seed.</strong> Infected rhizomes are the cause of the shortage. Buying cheap seed reproduces the exact failure you are trying to exploit.</li>
+<li><strong>Drainage.</strong> Ginger rots in waterlogged soil. The plot's drainage history must be checked before planting, not after.</li>
+<li><strong>Disease protocol.</strong> Crop rotation, early scouting, and strict field hygiene are the whole game.</li>
+<li><strong>Price at harvest, not price today.</strong> The model only works at shortage prices. Dried and powdered product is the hedge.</li>
+<li><strong>Processing uplift.</strong> Drying converts a perishable commodity into a storable product worth 2–4x fresh-equivalent value.</li>
+<li><strong>Labor.</strong> Planting, weeding, and harvesting are labor-heavy; the workforce must be planned and costed.</li>
+</ol>
+<div class="fail"><div class="callout-label">Glaring points of failure</div><p><strong>Glaring points of failure</strong></p>
+<ul>
+<li><strong>The economics only work at shortage prices.</strong> At the pre-shortage farmgate of GHC 5/kg, 5–8 tonnes yields GHC 25K–40K against a cost of GHC 23K–40K: breakeven at best, a loss at worst. The projected profit is a bet that the shortage persists.</li>
+<li><strong>Seed is 50–65% of the budget and is also the primary risk.</strong> GHC 12K–25K of a GHC 23K–40K budget goes into rhizomes. One bad source and the pilot fails on day one.</li>
+<li><strong>No land is secured.</strong> "Volta plot" is an assumption. Ginger needs well-drained land, and the document itself lists drainage history as unchecked.</li>
+<li><strong>The yield assumption is the national average, not the disease-adjusted case.</strong> The plan says "plan for the low end" and then models 5–8 tonnes. A disease-cut year can halve that.</li>
+<li><strong>There are no buyer commitments.</strong> "39+ exporters" and "56 overseas buyers" are lists, not demand. No processor has quoted a volume or a price.</li>
+<li><strong>The processing capex is deferred but not solved.</strong> A drying shed and grinder cost GHC 15K–30K, which is another full pilot's budget.</li>
+</ul></div>
+<div class="fix"><div class="callout-label">What would make it investable</div><p><strong>What would make it investable</strong></p>
+<p>Run <strong>0.5 acres</strong> with certified seed from a named source, on land with verified drainage, and pre-sell the fresh harvest to two sobolo makers or traders. Budget GHC 12K–20K. Add the dryer only after one clean harvest. If the crop fails, the loss is a pilot, not a business.</p></div>
+<h1 id="sec-8-cross-portfolio-failure-patterns">8. Cross-Portfolio Failure Patterns</h1>
+<p>These are the failures that repeat across projects. Fixing them once fixes all five.</p>
+<h2>8.1 No operator on the ground</h2>
+<p>Every plan is written as if Kofi will personally supervise construction, buy stock, hire staff, and sell product. He is in the United States. Not one document names a manager, a salary, an equity stake, or a performance metric. This is the single largest predictor of failure in the entire portfolio.</p>
+<p><strong>Fix:</strong> no project receives money until a named on-site operator has a signed agreement with a salary, defined authority, and three measurable KPIs.</p>
+<h2>8.2 One plot, two balance sheets</h2>
+<p>The poultry plan pledges 3 acres as loan collateral. The goat plan uses the same 3 acres as its site. Neither has a title, survey, receipt, or photograph. At best this is sloppy; at worst it is collateral misrepresentation.</p>
+<p><strong>Fix:</strong> resolve the land file before anything else. One owner, one survey, one title, one business per plot.</p>
+<h2>8.3 The capital stack is imaginary</h2>
+<table><thead><tr><th>Project</th><th>Ask</th><th>Source of funds named</th></tr></thead><tbody><tr><td>Poultry</td><td>GHS 305K–533K</td><td>"Bank loan or government program" — no application, no approval</td></tr><tr><td>Goat</td><td>GHS 22K–34K</td><td>Owner equity — not identified</td></tr><tr><td>Foundation</td><td>GHS 300K–830K</td><td>Grants — no submission, no relationship</td></tr><tr><td>Farmstay</td><td>$17K–22K</td><td>Unstated</td></tr><tr><td>Ginger</td><td>GHS 23K–40K</td><td>Unstated</td></tr><tr><td><strong>Total</strong></td><td><strong>≈ GHS 0.85M–1.7M ($70K–140K)</strong></td><td><strong>$0 committed</strong></td></tr></tbody></table>
+<p>Against this, verified liquid capital is <strong>under $2,500</strong>: cash of $744 (last checked in August and never re-verified) and a stock portfolio worth $1,636.18, already down 40.1%. The gap is 30–60x. That is not a financing problem to be solved by a better pitch; it is a scope problem.</p>
+<h2>8.4 Placeholder financials and contradictory versions</h2>
+<p>The documents contain bracketed placeholders in the sections a lender reads first: <code>[Your Farm Name]</code>, <code>[Location]</code>, <code>[X]%</code>, <code>[Loan Amount]</code>. Poultry has four capital figures; the foundation has four beneficiary counts; the farmstay has two cumulative capex figures. A loan officer or grant committee reads every version and concludes the applicant does not have a plan.</p>
+<p><strong>Fix:</strong> one master model per project, one dated exchange rate, one set of assumptions, and a version number. Delete the superseded drafts from the submission folder.</p>
+<h2>8.5 Scale before proof</h2>
+<ul>
+<li>Poultry: 2,000 → 4,000 birds in six months, with three overlapping batches before one completed cycle.</li>
+<li>Farmstay: one cabin to three cabins before one is booked.</li>
+<li>Foundation: one center to three centers before one enrolls a student.</li>
+</ul>
+<p>Each plan contains the correct advice — prove the model first — and then violates it in the next section.</p>
+<h2>8.6 Grant dependency dressed as a business</h2>
+<p>The foundation's Year 1 is roughly 79% grants, corporate partnerships, and donations, yet it reports a surplus. The farmstay's "total capital to self-sustaining" excludes the phases that actually make it self-sustaining. The goat and ginger plans are honest about investment phases; the other two are not.</p>
+<h2>8.7 Unverified statistics in decision-driving positions</h2>
+<ul>
+<li>"$248B global goat meat market" — contradicted by the same document's $8.7B figure.</li>
+<li>A GHS 5.0/USD conversion with no date.</li>
+<li>60% occupancy for an unbuilt remote cabin.</li>
+<li>95% survival for a first-time poultry operator.</li>
+</ul>
+<p>Each one, if wrong, flips the conclusion. None has a primary source in the file.</p>
+<h2>8.8 No kill criteria</h2>
+<p>No document states what result would make you stop. Without a written stop rule, every project continues by default, and attention — your scarcest capital — is spread across five ventures instead of concentrated on one.</p>
+<h1 id="sec-9-recommended-sequence">9. Recommended Sequence</h1>
+<p>The portfolio does not need more plans. It needs an order of operations.</p>
+<table><thead><tr><th>Rank</th><th>Move</th><th>Why it comes first</th><th>Capital</th><th>Gate to proceed</th></tr></thead><tbody><tr><td>1</td><td><strong>Resolve the land file</strong></td><td>Every project depends on it; it is also the loan collateral</td><td>GHS 5K–10K legal and survey</td><td>Title and survey in hand, one business assigned to the plot</td></tr><tr><td>2</td><td><strong>Ginger 0.5-acre trial</strong></td><td>Best unit economics; fastest cash cycle; smallest loss if wrong</td><td>GHS 12K–20K</td><td>Certified seed source + verified drainage + 2 buyer conversations</td></tr><tr><td>3</td><td><strong>Goat 5-head pilot</strong></td><td>Small enough to self-fund; builds a real asset</td><td>GHS 22K–34K</td><td>Resident caretaker + vet + PPR plan</td></tr><tr><td>4</td><td><strong>Foundation sub-GHS 50K pilot</strong></td><td>Grant-aligned, low capex, builds the track record the big grants require</td><td>Under GHS 50K</td><td>Registration complete + one partner site + 100-student target</td></tr><tr><td>5</td><td><strong>Farmstay one cabin</strong></td><td>Asset-backed and distinctive, but only after land and operator</td><td>$17K–22K</td><td>Titled plot + named local manager + 40% occupancy test</td></tr><tr><td>6</td><td><strong>Poultry 300–500 birds</strong></td><td>The biggest capital sink and the most competitive market; prove it small</td><td>GHS 40K–70K</td><td>Pre-sold output + named manager + water and power confirmed</td></tr></tbody></table>
+<p><strong>Parked, not killed:</strong> the 4,000-bird poultry build, the three-center foundation, and the five-cabin farmstay. Each becomes viable after the pilot beneath it produces evidence.</p>
+<h2>What this sequence protects</h2>
+<ul>
+<li>It keeps the stock portfolio intact. Selling a portfolio that is already down 40% to fund an unproven farm is how wealth is destroyed twice.</li>
+<li>It caps total pilot exposure at roughly <strong>GHS 80K–120K</strong>, phased, instead of GHS 0.85M–1.7M at once.</li>
+<li>It produces evidence — mortality, yield, occupancy, completion — that a lender or grant committee can actually underwrite.</li>
+</ul>
+<h1 id="sec-10-90-day-action-plan">10. 90-Day Action Plan</h1>
+<h2>Weeks 1–2 — Decide and document</h2>
+<ul>
+<li>Pull the land file together: title, survey, receipts, photographs, coordinates. If it does not exist, start the process and stop all build planning.</li>
+<li>Choose <strong>one</strong> pilot from the sequence above. Write it on one page with a budget and a stop rule.</li>
+<li>Re-verify cash and the portfolio balance; the $744 cash figure is from August.</li>
+</ul>
+<h2>Weeks 3–6 — Verify the ground truth</h2>
+<ul>
+<li>Land: surveyor, chief/assembly conversation, title search.</li>
+<li>Ginger: certified seed price and source; two buyer conversations; drainage check.</li>
+<li>Goat: breeder visit, vet agreement, caretaker interview.</li>
+<li>Poultry (only if chosen): current chick, feed, and live-bird prices from three suppliers and three buyers.</li>
+</ul>
+<h2>Weeks 7–10 — Build the pilot budget</h2>
+<ul>
+<li>One model, one dated exchange rate, one set of assumptions.</li>
+<li>Sensitivity: −20% selling price, +20% feed or input cost, −20% yield.</li>
+<li>Operator agreement: name, salary, authority, three KPIs, review date.</li>
+</ul>
+<h2>Weeks 11–13 — Start or stop</h2>
+<ul>
+<li>If the gate conditions are met, start the pilot at half the planned scale.</li>
+<li>If they are not, write down why and revisit in six months. That is a successful outcome, not a failure.</li>
+</ul>
+<h1 id="sec-11-what-would-change-this-verdict">11. What Would Change This Verdict</h1>
+<p>Five documents would move the poultry project — and the portfolio — from red to financeable:</p>
+<ol>
+<li>A title deed and survey in Kofi's name, with one business assigned to the plot.</li>
+<li>Signed offtake agreements or letters of intent from named buyers.</li>
+<li>A named on-site manager with a contract, salary, and KPIs.</li>
+<li>One reconciled financial model with a dated exchange rate and a sensitivity table.</li>
+<li>Committed capital from a source other than the stock portfolio.</li>
+</ol>
+<p>Short of all five, the correct move is a small pilot. With all five, the larger build becomes a legitimate conversation.</p>
+<h1 id="sec-appendix-a-source-documents-reviewed">Appendix A — Source Documents Reviewed</h1>
+<table><thead><tr><th>Project</th><th>Documents</th></tr></thead><tbody><tr><td>Poultry</td><td><code>poultry_farm_business_plan.md</code>, <code>poultry_farm_2000_birds_startup_plan.md</code>, <code>poultry_farm_ghana_guide.md</code>, <code>poultry_farm_next_steps.md</code>, <code>loan_application_package.md</code>, <code>bsfl_production_business_plan.md</code></td></tr><tr><td>Goat</td><td><code>goat-farm-business-plan.md</code>, <code>goat-industry-research.md</code></td></tr><tr><td>Foundation</td><td><code>rural_computer_literacy_foundation.md</code>, <code>mastercard_foundation_proposal.md</code>, <code>mtn_foundation_proposal.md</code>, <code>mtn_foundation_criteria.md</code>, <code>constitution.md</code></td></tr><tr><td>Farmstay</td><td><code>tapa-abotoase-farmstay-plan.md</code>, <code>tapa-abotoase-scouting-brief.md</code></td></tr><tr><td>Ginger</td><td><code>ghana_ginger_feasibility.md</code></td></tr></tbody></table>
+<h1 id="sec-appendix-b-verification-checklist">Appendix B — Verification Checklist</h1>
+<ul>
+<li>☐ Land title, survey, and receipt for the 3-acre plot</li>
+<li>☐ Written confirmation of which business owns the plot</li>
+<li>☐ Dated GHS/USD exchange rate used in every model</li>
+<li>☐ Current farmgate prices: goat, ginger, day-old chicks, live broilers, feed</li>
+<li>☐ Named seed supplier with certification for ginger</li>
+<li>☐ Named breeder and vet for goats</li>
+<li>☐ Two signed buyer letters of intent per pilot</li>
+<li>☐ Operator contract with salary and KPIs</li>
+<li>☐ Water, power, and road access quotes</li>
+<li>☐ EPA, building, and district permits priced</li>
+<li>☐ Insurance quotes: property, livestock, liability</li>
+<li>☐ Written kill criteria for each pilot</li>
+</ul>
+<h1 id="sec-appendix-c-assumptions-and-limitations">Appendix C — Assumptions and Limitations</h1>
+<ul>
+<li>All figures are quoted from the workspace documents and cross-checked between versions. External market statistics were not independently re-verified.</li>
+<li>USD conversions use the GHS 12.4/USD rate implied by the goat plan. A single dated rate should replace this before any external submission.</li>
+<li>No site visits, contractor quotes, or buyer interviews were conducted for this review.</li>
+<li>Ratings in the scorecard are judgments based on documentation quality and internal consistency, not forecasts.</li>
+<li>This document is a decision aid, not investment, legal, or tax advice.</li>
+</ul>
+</body></html>

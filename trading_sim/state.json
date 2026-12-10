@@ -1,12 +1,19 @@
 {
- "cash": 1416.0412768456242,
+ "cash": 1287.8718755953275,
  "positions": {
   "LULU": {
-   "shares": 1.1874,
-   "entry": 101.05999755859375,
-   "entry_date": "2026-11-30",
+   "shares": 1.2742,
+   "entry": 94.18000030517578,
+   "entry_date": "2026-12-10",
    "notional": 120.0,
-   "sma20": 107.28
+   "sma20": 103.31
+  },
+  "PYPL": {
+   "shares": 2.1994,
+   "entry": 54.560001373291016,
+   "entry_date": "2026-12-10",
+   "notional": 120.0,
+   "sma20": 57.5
   }
  },
  "closed": [
@@ -119,6 +126,17 @@
    "pnl_usd": 8.18,
    "hold_days": 3,
    "reason": "take-profit"
+  },
+  {
+   "ticker": "LULU",
+   "entry": 101.06,
+   "exit": 94.18,
+   "entry_date": "2026-11-30",
+   "exit_date": "2026-12-10",
+   "pnl_pct": -6.81,
+   "pnl_usd": -8.17,
+   "hold_days": 8,
+   "reason": "stop-loss"
   }
  ],
  "puts": [
@@ -4610,6 +4628,50 @@
     "oversold_quality(-42% vs 200ma)",
     "breakout(volx2.2)"
    ]
+  },
+  {
+   "ticker": "SMR",
+   "date": "2026-12-10",
+   "price": 2.78,
+   "score": 82.5,
+   "rsi": 26.8,
+   "relvol": 0.89,
+   "vs_200ma": -69.4,
+   "vs_52w_high": -86.9,
+   "flags": [
+    "oversold_quality(-69% vs 200ma)",
+    "rsi(27)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "TE",
+   "date": "2026-12-10",
+   "price": 1.12,
+   "score": 72.5,
+   "rsi": 32.8,
+   "relvol": 0.55,
+   "vs_200ma": -78.5,
+   "vs_52w_high": -90.7,
+   "flags": [
+    "oversold_quality(-79% vs 200ma)",
+    "rsi(33)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "CCJ",
+   "date": "2026-12-10",
+   "price": 62.63,
+   "score": 65.5,
+   "rsi": 38.5,
+   "relvol": 0.75,
+   "vs_200ma": -35.4,
+   "vs_52w_high": -53.3,
+   "flags": [
+    "oversold_quality(-35% vs 200ma)",
+    "near_52w_low"
+   ]
   }
  ],
  "lottery": {
@@ -5005,6 +5067,14 @@
    "side": "long",
    "entry": 7239.5,
    "exit": 7219.5,
+   "reason": "sl",
+   "pnl": -100.0
+  },
+  {
+   "date": "2026-12-10",
+   "side": "long",
+   "entry": 7178.75,
+   "exit": 7158.75,
    "reason": "sl",
    "pnl": -100.0
   }
@@ -7016,6 +7086,34 @@
    "reason": "sma20>sma50 uptrend",
    "s20": 57.75,
    "s50": 57.03
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "LULU",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 103.31,
+   "s50": 102.17
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "KMB",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 108.11,
+   "s50": 106.02
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "ZTS",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 81.88,
+   "s50": 79.67
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "PYPL",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 57.5,
+   "s50": 57.07
   }
  ],
  "value_cache": {
@@ -8012,15 +8110,10 @@
  },
  "fetch_health": {
   "es_5m": {
-   "last_ok": "2026-12-09T21:15:07+00:00",
-   "last_try": "2026-12-09T21:15:07+00:00",
+   "last_ok": "2026-12-10T21:15:07+00:00",
+   "last_try": "2026-12-10T21:15:07+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-11-24T21:15:07+00:00",
-     "ok": true,
-     "note": "194 bars for 2026-11-24"
-    },
     {
      "ts": "2026-11-25T21:15:07+00:00",
      "ok": true,
@@ -8075,19 +8168,19 @@
      "ts": "2026-12-09T21:15:07+00:00",
      "ok": true,
      "note": "194 bars for 2026-12-09"
+    },
+    {
+     "ts": "2026-12-10T21:15:07+00:00",
+     "ok": true,
+     "note": "194 bars for 2026-12-10"
     }
    ]
   },
   "yahoo": {
-   "last_ok": "2026-12-09T21:15:07+00:00",
-   "last_try": "2026-12-09T21:15:07+00:00",
+   "last_ok": "2026-12-10T21:15:07+00:00",
+   "last_try": "2026-12-10T21:15:07+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-11-24T21:15:07+00:00",
-     "ok": true,
-     "note": "ok=5 fail=0"
-    },
     {
      "ts": "2026-11-25T21:15:07+00:00",
      "ok": true,
@@ -8140,6 +8233,11 @@
     },
     {
      "ts": "2026-12-09T21:15:07+00:00",
+     "ok": true,
+     "note": "ok=4 fail=0"
+    },
+    {
+     "ts": "2026-12-10T21:15:07+00:00",
      "ok": true,
      "note": "ok=4 fail=0"
     }
