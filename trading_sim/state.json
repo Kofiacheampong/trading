@@ -755,7 +755,8 @@
    "spot": 96.89,
    "expiry": "2026-12-11",
    "credit": 1.05,
-   "outcome": null
+   "outcome": "win",
+   "expiry_close": 95.68
   },
   {
    "ticker": "KMB",
@@ -764,7 +765,8 @@
    "spot": 109.4,
    "expiry": "2026-12-11",
    "credit": 1.17,
-   "outcome": null
+   "outcome": "win",
+   "expiry_close": 104.65
   },
   {
    "ticker": "PYPL",
@@ -773,7 +775,8 @@
    "spot": 57.84,
    "expiry": "2026-12-11",
    "credit": 0.63,
-   "outcome": null
+   "outcome": "win",
+   "expiry_close": 55.49
   }
  ],
  "events": [],
@@ -4672,6 +4675,50 @@
     "oversold_quality(-35% vs 200ma)",
     "near_52w_low"
    ]
+  },
+  {
+   "ticker": "SMR",
+   "date": "2026-12-11",
+   "price": 2.74,
+   "score": 82.5,
+   "rsi": 26.4,
+   "relvol": 1.19,
+   "vs_200ma": -69.6,
+   "vs_52w_high": -86.7,
+   "flags": [
+    "oversold_quality(-70% vs 200ma)",
+    "rsi(26)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "TE",
+   "date": "2026-12-11",
+   "price": 1.06,
+   "score": 72.5,
+   "rsi": 31.4,
+   "relvol": 0.64,
+   "vs_200ma": -79.6,
+   "vs_52w_high": -91.2,
+   "flags": [
+    "oversold_quality(-80% vs 200ma)",
+    "rsi(31)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "ONDS",
+   "date": "2026-12-11",
+   "price": 4.0,
+   "score": 65.5,
+   "rsi": 37.7,
+   "relvol": 0.93,
+   "vs_200ma": -50.8,
+   "vs_52w_high": -71.4,
+   "flags": [
+    "oversold_quality(-51% vs 200ma)",
+    "near_52w_low"
+   ]
   }
  ],
  "lottery": {
@@ -5075,6 +5122,14 @@
    "side": "long",
    "entry": 7178.75,
    "exit": 7158.75,
+   "reason": "sl",
+   "pnl": -100.0
+  },
+  {
+   "date": "2026-12-11",
+   "side": "short",
+   "entry": 7082.0,
+   "exit": 7102.0,
    "reason": "sl",
    "pnl": -100.0
   }
@@ -7114,6 +7169,34 @@
    "reason": "sma20>sma50 uptrend",
    "s20": 57.5,
    "s50": 57.07
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "LULU",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 102.87,
+   "s50": 102.16
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "KMB",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 107.98,
+   "s50": 106.22
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "ZTS",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 81.8,
+   "s50": 79.92
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "PYPL",
+   "reason": "sma20>sma50 uptrend",
+   "s20": 57.36,
+   "s50": 57.12
   }
  ],
  "value_cache": {
@@ -8110,15 +8193,10 @@
  },
  "fetch_health": {
   "es_5m": {
-   "last_ok": "2026-12-10T21:15:07+00:00",
-   "last_try": "2026-12-10T21:15:07+00:00",
+   "last_ok": "2026-12-11T21:15:07+00:00",
+   "last_try": "2026-12-11T21:15:07+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-11-25T21:15:07+00:00",
-     "ok": true,
-     "note": "194 bars for 2026-11-25"
-    },
     {
      "ts": "2026-11-26T21:15:06+00:00",
      "ok": false,
@@ -8173,19 +8251,19 @@
      "ts": "2026-12-10T21:15:07+00:00",
      "ok": true,
      "note": "194 bars for 2026-12-10"
+    },
+    {
+     "ts": "2026-12-11T21:15:07+00:00",
+     "ok": true,
+     "note": "194 bars for 2026-12-11"
     }
    ]
   },
   "yahoo": {
-   "last_ok": "2026-12-10T21:15:07+00:00",
-   "last_try": "2026-12-10T21:15:07+00:00",
+   "last_ok": "2026-12-11T21:15:07+00:00",
+   "last_try": "2026-12-11T21:15:07+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-11-25T21:15:07+00:00",
-     "ok": true,
-     "note": "ok=5 fail=0"
-    },
     {
      "ts": "2026-11-26T21:15:06+00:00",
      "ok": true,
@@ -8238,6 +8316,11 @@
     },
     {
      "ts": "2026-12-10T21:15:07+00:00",
+     "ok": true,
+     "note": "ok=4 fail=0"
+    },
+    {
+     "ts": "2026-12-11T21:15:07+00:00",
      "ok": true,
      "note": "ok=4 fail=0"
     }

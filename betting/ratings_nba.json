@@ -20,23 +20,23 @@
   "def": 1.0589
  },
  "Cleveland Cavaliers": {
-  "off": 1.031,
+  "off": 1.0309,
   "def": 1.0298
  },
  "Dallas Mavericks": {
-  "off": 1.0003,
+  "off": 1.0004,
   "def": 0.9921
  },
  "Denver Nuggets": {
   "off": 1.0188,
-  "def": 1.0153
+  "def": 1.0154
  },
  "Detroit Pistons": {
   "off": 0.9961,
   "def": 0.9595
  },
  "Golden State Warriors": {
-  "off": 0.9878,
+  "off": 0.9879,
   "def": 0.9923
  },
  "Houston Rockets": {
@@ -60,8 +60,8 @@
   "def": 0.9824
  },
  "Miami Heat": {
-  "off": 1.0434,
-  "def": 1.0356
+  "off": 1.0435,
+  "def": 1.0355
  },
  "Milwaukee Bucks": {
   "off": 0.9749,
@@ -97,7 +97,7 @@
  },
  "Portland Trail Blazers": {
   "off": 1.0246,
-  "def": 0.9776
+  "def": 0.9777
  },
  "Sacramento Kings": {
   "off": 0.9584,

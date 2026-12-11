@@ -2477,8 +2477,8 @@
    "edge": 0.245,
    "stake": 0.5,
    "entered": "2026-12-05",
-   "closing_odds": 2.2,
-   "closing_ts": "2026-12-10T15:00:03+00:00",
+   "closing_odds": 2.25,
+   "closing_ts": "2026-12-11T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2493,8 +2493,8 @@
    "edge": 0.342,
    "stake": 0.5,
    "entered": "2026-12-05",
-   "closing_odds": 2.0,
-   "closing_ts": "2026-12-10T15:00:03+00:00",
+   "closing_odds": 2.05,
+   "closing_ts": "2026-12-11T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2510,7 +2510,7 @@
    "stake": 0.5,
    "entered": "2026-12-05",
    "closing_odds": 3.8,
-   "closing_ts": "2026-12-10T15:00:03+00:00",
+   "closing_ts": "2026-12-11T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2525,8 +2525,8 @@
    "edge": 0.268,
    "stake": 0.5,
    "entered": "2026-12-06",
-   "closing_odds": 1.57,
-   "closing_ts": "2026-12-10T15:00:03+00:00",
+   "closing_odds": 1.59,
+   "closing_ts": "2026-12-11T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2541,8 +2541,8 @@
    "edge": 0.196,
    "stake": 0.5,
    "entered": "2026-12-06",
-   "closing_odds": 1.59,
-   "closing_ts": "2026-12-10T15:00:03+00:00",
+   "closing_odds": 1.61,
+   "closing_ts": "2026-12-11T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2557,8 +2557,8 @@
    "edge": 0.097,
    "stake": 0.5,
    "entered": "2026-12-06",
-   "closing_odds": 4.0,
-   "closing_ts": "2026-12-10T15:00:03+00:00",
+   "closing_odds": 3.9,
+   "closing_ts": "2026-12-11T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2573,8 +2573,8 @@
    "edge": 0.068,
    "stake": 0.5,
    "entered": "2026-12-07",
-   "closing_odds": 2.0,
-   "closing_ts": "2026-12-10T15:00:03+00:00",
+   "closing_odds": 1.95,
+   "closing_ts": "2026-12-11T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2589,8 +2589,8 @@
    "edge": 0.13,
    "stake": 0.5,
    "entered": "2026-12-07",
-   "closing_odds": 3.2,
-   "closing_ts": "2026-12-10T15:00:03+00:00",
+   "closing_odds": 3.1,
+   "closing_ts": "2026-12-11T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2605,8 +2605,8 @@
    "edge": 0.198,
    "stake": 2.0,
    "entered": "2026-12-08",
-   "closing_odds": 4.6,
-   "closing_ts": "2026-12-10T15:00:03+00:00",
+   "closing_odds": 4.5,
+   "closing_ts": "2026-12-11T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2621,8 +2621,8 @@
    "edge": 0.126,
    "stake": 0.5,
    "entered": "2026-12-08",
-   "closing_odds": 3.8,
-   "closing_ts": "2026-12-10T15:00:03+00:00",
+   "closing_odds": 3.7,
+   "closing_ts": "2026-12-11T15:00:03+00:00",
    "result": null,
    "pnl": null
   }

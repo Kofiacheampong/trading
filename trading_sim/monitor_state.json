@@ -2,13 +2,13 @@
  "levels": {
   "ADI:above:378": {
    "last_notify": "2026-11-23",
-   "last_px": 332.28,
+   "last_px": 338.14,
    "since": "2026-11-23",
    "state": "armed"
   },
   "ADI:below:330": {
    "last_notify": "2026-11-26",
-   "last_px": 332.28,
+   "last_px": 338.14,
    "since": "2026-11-24",
    "state": "armed"
   },
@@ -20,19 +20,19 @@
   },
   "AMPG:below:1.64": {
    "last_notify": "2026-11-25",
-   "last_px": 1.785,
+   "last_px": 1.77,
    "since": "2026-11-25",
    "state": "armed"
   },
   "AVAV:above:117": {
-   "last_notify": "2026-12-10",
-   "last_px": 145.445,
+   "last_notify": "2026-12-11",
+   "last_px": 138.485,
    "since": "2026-12-09",
    "state": "fired"
   },
   "AVAV:below:92": {
    "last_notify": "2026-11-26",
-   "last_px": 140.07,
+   "last_px": 135.85,
    "since": "2026-11-20",
    "state": "armed"
   },
@@ -44,121 +44,121 @@
   },
   "BWXT:below:112": {
    "last_notify": "2026-11-26",
-   "last_px": 127.51,
+   "last_px": 125.49,
    "since": "2026-11-25",
    "state": "armed"
   },
   "CCJ:above:72": {
    "last_notify": null,
-   "last_px": 63.0,
+   "last_px": 63.75,
    "since": "2026-11-20",
    "state": "armed"
   },
   "CCJ:below:59": {
    "last_notify": "2026-11-25",
-   "last_px": 63.0,
+   "last_px": 63.75,
    "since": "2026-11-25",
    "state": "armed"
   },
   "CEG:above:262": {
    "last_notify": "2026-12-03",
-   "last_px": 234.62,
+   "last_px": 227.27,
    "since": "2026-12-03",
    "state": "armed"
   },
   "CEG:below:228.63": {
-   "last_notify": null,
-   "last_px": 234.62,
-   "since": "2026-11-20",
-   "state": "armed"
+   "last_notify": "2026-12-11",
+   "last_px": 228.205,
+   "since": "2026-12-11",
+   "state": "fired"
   },
   "CIEN:above:288": {
    "last_notify": "2026-12-01",
-   "last_px": 232.625,
+   "last_px": 242.62,
    "since": "2026-12-01",
    "state": "armed"
   },
   "CIEN:below:210": {
    "last_notify": null,
-   "last_px": 232.625,
+   "last_px": 242.62,
    "since": "2026-11-20",
    "state": "armed"
   },
   "CIEN:below:225": {
    "last_notify": "2026-11-25",
-   "last_px": 232.625,
+   "last_px": 242.62,
    "since": "2026-11-25",
    "state": "armed"
   },
   "CLF:below:10.5": {
-   "last_notify": null,
-   "last_px": 10.985,
-   "since": "2026-11-20",
-   "state": "armed"
+   "last_notify": "2026-12-11",
+   "last_px": 10.39,
+   "since": "2026-12-11",
+   "state": "fired"
   },
   "CLF:below:9.0": {
    "last_notify": null,
-   "last_px": 10.985,
+   "last_px": 10.39,
    "since": "2026-11-20",
    "state": "armed"
   },
   "CRCL:above:67.5": {
    "last_notify": null,
-   "last_px": 46.42,
+   "last_px": 44.33,
    "since": "2026-11-20",
    "state": "armed"
   },
   "CRCL:below:49.9": {
-   "last_notify": "2026-12-10",
-   "last_px": 46.42,
+   "last_notify": "2026-12-11",
+   "last_px": 44.51,
    "since": "2026-12-09",
    "state": "fired"
   },
   "DRAM:above:42.4": {
    "last_notify": "2026-12-01",
-   "last_px": 40.04,
+   "last_px": 40.425,
    "since": "2026-12-01",
    "state": "armed"
   },
   "DRAM:below:30": {
    "last_notify": null,
-   "last_px": 40.04,
+   "last_px": 40.425,
    "since": "2026-11-20",
    "state": "armed"
   },
   "DRAM:below:33": {
    "last_notify": "2026-11-25",
-   "last_px": 40.04,
+   "last_px": 40.425,
    "since": "2026-11-25",
    "state": "armed"
   },
   "FCEL:above:10.1": {
    "last_notify": "2026-12-04",
-   "last_px": 8.56,
+   "last_px": 7.875,
    "since": "2026-12-01",
    "state": "armed"
   },
   "FCEL:below:5.71": {
    "last_notify": null,
-   "last_px": 8.56,
+   "last_px": 7.875,
    "since": "2026-11-20",
    "state": "armed"
   },
   "GDX:above:81": {
    "last_notify": "2026-12-10",
-   "last_px": 78.842,
+   "last_px": 79.02,
    "since": "2026-12-03",
    "state": "armed"
   },
   "GDX:below:68": {
    "last_notify": null,
-   "last_px": 78.842,
+   "last_px": 79.02,
    "since": "2026-11-20",
    "state": "armed"
   },
   "GEV:above:819": {
    "last_notify": "2026-12-02",
-   "last_px": 697.495,
+   "last_px": 685.33,
    "since": "2026-12-02",
    "state": "armed"
   },
@@ -170,19 +170,19 @@
   },
   "GLD:above:360": {
    "last_notify": null,
-   "last_px": 338.66,
+   "last_px": 340.78,
    "since": "2026-11-20",
    "state": "armed"
   },
   "GLD:below:315": {
    "last_notify": null,
-   "last_px": 338.66,
+   "last_px": 340.78,
    "since": "2026-11-20",
    "state": "armed"
   },
   "HIMS:above:22.8": {
    "last_notify": null,
-   "last_px": 13.32,
+   "last_px": 12.96,
    "since": "2026-11-20",
    "state": "armed"
   },
@@ -194,79 +194,79 @@
   },
   "HNST:below:3.5": {
    "last_notify": null,
-   "last_px": 4.415,
+   "last_px": 4.58,
    "since": "2026-11-20",
    "state": "armed"
   },
   "HNST:below:4.0": {
    "last_notify": null,
-   "last_px": 4.415,
+   "last_px": 4.58,
    "since": "2026-11-20",
    "state": "armed"
   },
   "HNST:below:4.5": {
    "last_notify": "2026-12-10",
-   "last_px": 4.415,
+   "last_px": 4.58,
    "since": "2026-12-10",
-   "state": "fired"
+   "state": "armed"
   },
   "INTC:above:65": {
    "last_notify": null,
-   "last_px": 54.28,
+   "last_px": 54.55,
    "since": "2026-11-20",
    "state": "armed"
   },
   "INTC:below:52": {
    "last_notify": "2026-11-25",
-   "last_px": 54.28,
+   "last_px": 54.55,
    "since": "2026-11-25",
    "state": "armed"
   },
   "IREN:above:20.7": {
    "last_notify": null,
-   "last_px": 13.85,
+   "last_px": 12.105,
    "since": "2026-11-20",
    "state": "armed"
   },
   "IREN:below:12.5": {
-   "last_notify": "2026-11-25",
-   "last_px": 13.85,
-   "since": "2026-11-25",
-   "state": "armed"
+   "last_notify": "2026-12-11",
+   "last_px": 12.465,
+   "since": "2026-12-11",
+   "state": "fired"
   },
   "KTOS:above:36.2": {
    "last_notify": null,
-   "last_px": 33.01,
+   "last_px": 32.41,
    "since": "2026-11-20",
    "state": "armed"
   },
   "KTOS:below:28": {
    "last_notify": "2026-11-24",
-   "last_px": 33.01,
+   "last_px": 32.41,
    "since": "2026-11-24",
    "state": "armed"
   },
   "MP:above:42.2": {
    "last_notify": null,
-   "last_px": 36.37,
+   "last_px": 35.165,
    "since": "2026-11-20",
    "state": "armed"
   },
   "MP:below:31.9": {
    "last_notify": null,
-   "last_px": 36.37,
+   "last_px": 35.165,
    "since": "2026-11-20",
    "state": "armed"
   },
   "NBIS:above:135": {
    "last_notify": null,
-   "last_px": 91.125,
+   "last_px": 84.41,
    "since": "2026-11-20",
    "state": "armed"
   },
   "NBIS:below:73.5": {
    "last_notify": null,
-   "last_px": 91.125,
+   "last_px": 84.41,
    "since": "2026-11-20",
    "state": "armed"
   },
@@ -278,162 +278,162 @@
   },
   "NVO:below:33": {
    "last_notify": null,
-   "last_px": 40.665,
+   "last_px": 40.85,
    "since": null,
    "state": "armed"
   },
   "NVO:below:36": {
    "last_notify": null,
-   "last_px": 40.665,
+   "last_px": 40.85,
    "since": "2026-11-20",
    "state": "armed"
   },
   "NVTS:above:8.55": {
    "last_notify": "2026-12-03",
-   "last_px": 7.035,
+   "last_px": 6.96,
    "since": "2026-12-03",
    "state": "armed"
   },
   "NVTS:below:6.0": {
    "last_notify": "2026-11-25",
-   "last_px": 7.035,
+   "last_px": 6.96,
    "since": "2026-11-25",
    "state": "armed"
   },
   "OKLO:above:24": {
    "last_notify": null,
-   "last_px": 18.61,
+   "last_px": 18.21,
    "since": "2026-11-20",
    "state": "armed"
   },
   "OKLO:below:18.5": {
-   "last_notify": "2026-12-08",
-   "last_px": 18.61,
-   "since": "2026-12-08",
-   "state": "armed"
+   "last_notify": "2026-12-11",
+   "last_px": 18.245,
+   "since": "2026-12-11",
+   "state": "fired"
   },
   "ON:above:70": {
    "last_notify": "2026-12-03",
-   "last_px": 62.58,
+   "last_px": 63.78,
    "since": "2026-12-01",
    "state": "armed"
   },
   "ON:below:60": {
    "last_notify": "2026-11-25",
-   "last_px": 62.58,
+   "last_px": 63.78,
    "since": "2026-11-25",
    "state": "armed"
   },
   "ONDS:above:5.45": {
    "last_notify": null,
-   "last_px": 4.11,
+   "last_px": 4.0,
    "since": "2026-11-20",
    "state": "armed"
   },
   "ONDS:below:3.9": {
    "last_notify": "2026-12-08",
-   "last_px": 4.11,
+   "last_px": 4.0,
    "since": "2026-12-08",
    "state": "armed"
   },
   "RCAT:above:3.85": {
    "last_notify": null,
-   "last_px": 2.155,
+   "last_px": 2.085,
    "since": "2026-11-20",
    "state": "armed"
   },
   "RCAT:below:1.8": {
    "last_notify": "2026-11-26",
-   "last_px": 2.155,
+   "last_px": 2.085,
    "since": "2026-11-24",
    "state": "armed"
   },
   "SMR:above:4.92": {
    "last_notify": null,
-   "last_px": 2.83,
+   "last_px": 2.765,
    "since": "2026-11-20",
    "state": "armed"
   },
   "SMR:below:3.4": {
-   "last_notify": "2026-12-10",
-   "last_px": 2.91,
+   "last_notify": "2026-12-11",
+   "last_px": 2.805,
    "since": "2026-12-07",
    "state": "fired"
   },
   "TXN:above:299": {
    "last_notify": null,
-   "last_px": 272.698,
+   "last_px": 276.215,
    "since": "2026-11-20",
    "state": "armed"
   },
   "TXN:below:240": {
    "last_notify": null,
-   "last_px": 272.698,
+   "last_px": 276.215,
    "since": null,
    "state": "armed"
   },
   "TXN:below:250": {
    "last_notify": null,
-   "last_px": 272.698,
+   "last_px": 276.215,
    "since": "2026-11-20",
    "state": "armed"
   },
   "TXN:below:266": {
    "last_notify": "2026-11-24",
-   "last_px": 272.698,
+   "last_px": 276.215,
    "since": "2026-11-24",
    "state": "armed"
   },
   "USAR:above:8.3": {
    "last_notify": "2026-12-02",
-   "last_px": 6.59,
+   "last_px": 6.33,
    "since": "2026-12-02",
    "state": "armed"
   },
   "USAR:below:6.5": {
-   "last_notify": "2026-12-08",
-   "last_px": 6.59,
-   "since": "2026-12-08",
-   "state": "armed"
+   "last_notify": "2026-12-11",
+   "last_px": 6.36,
+   "since": "2026-12-11",
+   "state": "fired"
   },
   "VRT:above:205": {
    "last_notify": "2026-12-03",
-   "last_px": 171.68,
+   "last_px": 171.57,
    "since": "2026-12-03",
    "state": "armed"
   },
   "VRT:below:148": {
    "last_notify": null,
-   "last_px": 171.68,
+   "last_px": 171.57,
    "since": "2026-11-20",
    "state": "armed"
   },
   "VST:above:132": {
    "last_notify": "2026-12-09",
-   "last_px": 132.5,
+   "last_px": 126.26,
    "since": "2026-12-09",
-   "state": "fired"
+   "state": "armed"
   },
   "VST:below:110": {
    "last_notify": null,
-   "last_px": 132.13,
+   "last_px": 126.26,
    "since": "2026-11-20",
    "state": "armed"
   },
   "WOLF:above:23.7": {
    "last_notify": null,
-   "last_px": 18.67,
+   "last_px": 17.82,
    "since": "2026-11-20",
    "state": "armed"
   },
   "WOLF:below:13.48": {
    "last_notify": null,
-   "last_px": 18.67,
+   "last_px": 17.82,
    "since": "2026-11-20",
    "state": "armed"
   }
  },
  "meta": {
-  "updated": "2026-12-10T20:50:06+00:00"
+  "updated": "2026-12-11T20:50:06+00:00"
  }
 }
