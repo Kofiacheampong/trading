@@ -5,7 +5,7 @@
  },
  "Boston Celtics": {
   "off": 0.9858,
-  "def": 0.936
+  "def": 0.9359
  },
  "Brooklyn Nets": {
   "off": 0.9853,
@@ -104,7 +104,7 @@
   "def": 1.0453
  },
  "San Antonio Spurs": {
-  "off": 1.0268,
+  "off": 1.0267,
   "def": 0.9509
  },
  "Toronto Raptors": {
