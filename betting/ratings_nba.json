@@ -13,7 +13,7 @@
  },
  "Charlotte Hornets": {
   "off": 0.9264,
-  "def": 0.988
+  "def": 0.9879
  },
  "Chicago Bulls": {
   "off": 1.0209,
@@ -28,7 +28,7 @@
   "def": 0.9921
  },
  "Denver Nuggets": {
-  "off": 1.0188,
+  "off": 1.0189,
   "def": 1.0154
  },
  "Detroit Pistons": {
@@ -113,7 +113,7 @@
  },
  "Utah Jazz": {
   "off": 0.9682,
-  "def": 1.0149
+  "def": 1.015
  },
  "Washington Wizards": {
   "off": 0.9791,
