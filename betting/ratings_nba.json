@@ -36,7 +36,7 @@
   "def": 0.9595
  },
  "Golden State Warriors": {
-  "off": 0.9879,
+  "off": 0.988,
   "def": 0.9923
  },
  "Houston Rockets": {
@@ -57,7 +57,7 @@
  },
  "Memphis Grizzlies": {
   "off": 1.0382,
-  "def": 0.9824
+  "def": 0.9825
  },
  "Miami Heat": {
   "off": 1.0435,
@@ -84,12 +84,12 @@
   "def": 0.9863
  },
  "Orlando Magic": {
-  "off": 0.9674,
+  "off": 0.9675,
   "def": 0.985
  },
  "Philadelphia 76ers": {
   "off": 1.0068,
-  "def": 0.9978
+  "def": 0.9979
  },
  "Phoenix Suns": {
   "off": 1.002,
