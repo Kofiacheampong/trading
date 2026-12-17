@@ -13,11 +13,11 @@
  },
  "Charlotte Hornets": {
   "off": 0.9264,
-  "def": 0.9879
+  "def": 0.9878
  },
  "Chicago Bulls": {
   "off": 1.0209,
-  "def": 1.0589
+  "def": 1.0588
  },
  "Cleveland Cavaliers": {
   "off": 1.0309,
@@ -48,7 +48,7 @@
   "def": 1.0149
  },
  "Los Angeles Clippers": {
-  "off": 0.9763,
+  "off": 0.9762,
   "def": 1.0211
  },
  "Los Angeles Lakers": {

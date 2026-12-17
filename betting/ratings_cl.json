@@ -1,82 +1,82 @@
 {
- "Slovan Bratislava": {
-  "attack": 0.997,
-  "defense": 1.002
- },
- "Real Betis": {
-  "attack": 1.002,
-  "defense": 0.997
- },
- "Viking FK": {
-  "attack": 1.002,
-  "defense": 1.004
- },
- "Galatasaray": {
-  "attack": 1.005,
-  "defense": 1.0
- },
- "Sporting CP": {
-  "attack": 1.001,
-  "defense": 1.002
- },
- "Real Madrid": {
-  "attack": 1.008,
-  "defense": 1.001
- },
- "Borussia Dortmund": {
+ "Barcelona": {
   "attack": 1.003,
-  "defense": 1.001
- },
- "AEK Athens": {
-  "attack": 1.005,
-  "defense": 1.005
- },
- "Inter Milan": {
-  "attack": 1.001,
-  "defense": 0.999
- },
- "Lille": {
-  "attack": 1.001,
-  "defense": 0.968
+  "defense": 0.998
  },
  "Villarreal": {
   "attack": 1.001,
   "defense": 1.001
  },
- "Porto": {
-  "attack": 1.003,
-  "defense": 0.996
- },
- "VfB Stuttgart": {
-  "attack": 0.965,
-  "defense": 1.001
- },
  "Feyenoord": {
   "attack": 0.999,
-  "defense": 1.005
- },
- "Club Brugge": {
-  "attack": 0.998,
   "defense": 1.003
+ },
+ "VfB Stuttgart": {
+  "attack": 0.977,
+  "defense": 1.001
+ },
+ "Lille": {
+  "attack": 1.001,
+  "defense": 0.979
+ },
+ "AEK Athens": {
+  "attack": 1.003,
+  "defense": 1.003
+ },
+ "Real Betis": {
+  "attack": 1.001,
+  "defense": 0.998
  },
  "Atletico Madrid": {
   "attack": 1.001,
   "defense": 0.999
  },
- "Barcelona": {
-  "attack": 1.005,
-  "defense": 0.997
+ "Inter Milan": {
+  "attack": 1.001,
+  "defense": 0.999
  },
- "Napoli": {
-  "attack": 1.003,
-  "defense": 1.001
+ "Viking FK": {
+  "attack": 1.001,
+  "defense": 1.003
  },
  "LASK": {
   "attack": 1.001,
   "defense": 1.001
  },
+ "Sporting CP": {
+  "attack": 1.001,
+  "defense": 1.001
+ },
+ "Napoli": {
+  "attack": 1.002,
+  "defense": 1.001
+ },
+ "Club Brugge": {
+  "attack": 0.999,
+  "defense": 1.002
+ },
+ "Borussia Dortmund": {
+  "attack": 1.002,
+  "defense": 1.001
+ },
+ "Slovan Bratislava": {
+  "attack": 0.998,
+  "defense": 1.001
+ },
+ "Porto": {
+  "attack": 1.002,
+  "defense": 0.997
+ },
  "Paris Saint-Germain": {
   "attack": 1.001,
   "defense": 0.999
+ },
+ "Galatasaray": {
+  "attack": 1.003,
+  "defense": 1.0
+ },
+ "Real Madrid": {
+  "attack": 1.005,
+  "defense": 1.001
  }
 }
