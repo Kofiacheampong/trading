@@ -27,13 +27,13 @@
 4. **Momentum Call Scanner** (`trading_sim/momentum_calls.py` + `options_data.py`) — built 8/6/26 from friend's alert system; RSI≥70, Z≥+2.5σ vs 20d, vol≥1.5× (time-corrected), SPY>200MA + VIX<20, 15-DTE ATM/ITM call, confidence≥0.60, exits TP+100%/SL−50%/time-stop 7 DTE. **Added 8/10/26 gates:** ADX(14)≥25 trend-strength, no entries gapped up >3% into sweep, no call straddling next earnings (Yahoo quoteSummary calendarEvents). Cron: 4 sweeps Mon–Fri 9:35/10:05/10:35/11:05 AM ET → Telegram; Thu cutoff 11 AM (no weekend holds); dedupe in state.json `call_flags`. Spec: `trading_sim/MOMENTUM_CALLS_SPEC.md`. KEY FINDING: friend's alerts were stale EOD data (quoted 8/5 close as spot on 8/6 — FSLY gapped −13%, his $26C crushed; stock later recovered to $25.98 on 8/10 Skyfire news — thesis right, timing wrong). We scan live only. Flags paper-trade in the daily sim step (4:15 PM) with TP +100%/SL −50%/time-stop 7 DTE; Saturday report shows CALL FLAGS win rate. Go-live gate (LEVER 3): ≥10 paper flags, win rate ≥55% + avg win/loss ≥1.5 → IBKR $100–150/trade.
 9b. **Fade-the-flag paper sim** (`trading_sim/fade_flags.py`, added 8/16/26) — LEVER 3C. Kofi greenlit after NetPicks 8-Minute Cookbook (Mike Rykse). Takes the OPPOSITE side of every momentum call flag (dated ≥8/16/26, no retro): sells a call credit spread (5% OTM short strike, next strike long, same expiry + time-stop as the flag). Exits: buy back at 50% of credit / cut at 2× credit / time stop / intrinsic at expiry. Gate: ≥10 resolved, WR ≥55%, avg W/L ≥1.5; report shows head-to-head fade vs momentum on matched flags. Tests whether fading overbought extremes beats following them (OR-fade backtest says fades win). Spec: `trading_sim/FADE_FLAGS_SPEC.md`.
 
-## Current Portfolio — verified Dec 5, 2026 (weekly check-in; prices = Fri Dec 4 close)
-**Headline (ALL accounts, incl. Fidelity): $1,636.18 value vs $2,732.97 cost = −$1,096.79 (−40.1%); +$109.46 on the week.**
-- **DRAM** 15.5176 sh @ $64.35 — $655.31, **−34.4% (−$343.25)**; week +12.4% (+$72.31); just under the ▲$42.4 reclaim trigger ($42.23)
-- **MP** 5.9683 sh @ $67.35 — $236.70, **−41.1% (−$165.26)**; week +10.8% (+$22.98)
-- **INTC** 12.6867 sh (1.6867 IBKR + 11 Fidelity) @ $104.34 — $742.30, **−43.9% (−$581.43)**; week +1.9% (+$14.08); biggest dollar drag
-- **AMPG** 1 sh @ $8.72 — $1.87, **−78.6% (−$6.85)**; week +5.1%
-- Week regime: SPY −0.0%, QQQ +0.5%, VIX 21.67 (+17% Friday). Memory/AI rebound Mon–Thu (Micron upgrade 12/3), then Friday chip selloff on an OpenAI revenue report; INTC gave back a +4.2% Thursday pop on Tesla 14A talks.
+## Current Portfolio — verified Dec 19, 2026 (weekly check-in; prices = Fri Dec 18 close)
+**Headline (ALL accounts, incl. Fidelity): $1,608.49 value vs $2,732.97 cost = −$1,124.48 (−41.1%); +$76.98 on the week.**
+- **DRAM** 15.5176 sh @ $64.35 — $651.12, **−34.8% (−$347.44)**; week +4.0% (+$24.98); $41.96, still just under the ▲$42.4 reclaim trigger
+- **MP** 5.9683 sh @ $67.35 — $209.55, **−47.9% (−$192.42)**; week −0.3% (−$0.72); $35.11
+- **INTC** 12.6867 sh (1.6867 IBKR + 11 Fidelity) @ $104.34 — $745.98, **−43.6% (−$577.75)**; week +7.6% (+$52.65); $58.80 — Thu +9.2% on the chip rally; biggest dollar drag
+- **AMPG** 1 sh @ $8.72 — $1.85, **−78.8% (−$6.87)**; week +3.4% (+$0.06)
+- Week regime: SPX +3.3% to 7301 (QQQ ~+6%), VIX 23.25 → 17.39. Two-day chip/AI melt-up Thu–Fri (sector +8.2%, best 2-day since Apr 2025) after AI-financing fears washed out; Apple ~$8.5B Micron memory deal 12/16, MU +7.2% then −5% after guidance; INTC also got a Lone Pine 5.99M-share stake disclosure + Senate chip-export hearing ahead. INTC now −43.6% vs cost (was −43.9%).
 - ⚠️ Assumption to verify: Fidelity's 11 INTC sh are carried at the same $104.34 basis as IBKR (IBKR basis confirmed; Fidelity's never checked).
 - Cash $744.29 is from the **Aug 14** snapshot — never re-verified; do NOT treat as current.
 - History: **ONDS sold Aug 13, 2026 @ $9.10 → +$100.91 realized (+15.8%)** (81.5526 sh @ $7.85, net $741.10 after $1.03 fees). **MDB sold Aug 3** to fund that entry.

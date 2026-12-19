@@ -4,8 +4,8 @@
   "def": 0.9932
  },
  "Boston Celtics": {
-  "off": 0.9858,
-  "def": 0.9359
+  "off": 0.9859,
+  "def": 0.936
  },
  "Brooklyn Nets": {
   "off": 0.9853,
@@ -52,7 +52,7 @@
   "def": 1.0211
  },
  "Los Angeles Lakers": {
-  "off": 1.0307,
+  "off": 1.0308,
   "def": 0.9884
  },
  "Memphis Grizzlies": {
@@ -104,7 +104,7 @@
   "def": 1.0453
  },
  "San Antonio Spurs": {
-  "off": 1.0267,
+  "off": 1.0266,
   "def": 0.9509
  },
  "Toronto Raptors": {
@@ -112,8 +112,8 @@
   "def": 0.9855
  },
  "Utah Jazz": {
-  "off": 0.9682,
-  "def": 1.015
+  "off": 0.9683,
+  "def": 1.0151
  },
  "Washington Wizards": {
   "off": 0.9791,
