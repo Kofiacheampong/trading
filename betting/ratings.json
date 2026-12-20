@@ -1,82 +1,82 @@
 {
  "Arsenal": {
-  "attack": 2.038,
-  "defense": 0.329
+  "attack": 2.045,
+  "defense": 0.33
  },
  "Manchester City": {
-  "attack": 2.379,
-  "defense": 0.625
- },
- "Manchester United": {
-  "attack": 0.799,
-  "defense": 1.894
- },
- "Aston Villa": {
-  "attack": 1.129,
-  "defense": 0.75
- },
- "Liverpool": {
-  "attack": 0.919,
-  "defense": 0.677
- },
- "Bournemouth": {
-  "attack": 1.158,
-  "defense": 0.891
- },
- "Sunderland": {
-  "attack": 0.499,
-  "defense": 0.775
- },
- "Brighton & Hove Albion": {
-  "attack": 0.719,
-  "defense": 0.519
- },
- "Brentford": {
-  "attack": 1.682,
+  "attack": 2.386,
   "defense": 0.627
  },
+ "Manchester United": {
+  "attack": 0.802,
+  "defense": 1.898
+ },
+ "Aston Villa": {
+  "attack": 1.132,
+  "defense": 0.752
+ },
+ "Liverpool": {
+  "attack": 0.927,
+  "defense": 0.683
+ },
+ "Bournemouth": {
+  "attack": 1.156,
+  "defense": 0.896
+ },
+ "Sunderland": {
+  "attack": 0.501,
+  "defense": 0.777
+ },
+ "Brighton & Hove Albion": {
+  "attack": 0.722,
+  "defense": 0.52
+ },
+ "Brentford": {
+  "attack": 1.678,
+  "defense": 0.635
+ },
  "Chelsea": {
-  "attack": 1.178,
-  "defense": 1.16
+  "attack": 1.182,
+  "defense": 1.163
  },
  "Fulham": {
-  "attack": 1.024,
-  "defense": 1.179
+  "attack": 0.946,
+  "defense": 1.189
  },
  "Newcastle United": {
-  "attack": 1.186,
-  "defense": 1.022
+  "attack": 1.201,
+  "defense": 1.018
  },
  "Everton": {
-  "attack": 0.717,
-  "defense": 1.048
+  "attack": 0.72,
+  "defense": 1.05
  },
  "Leeds United": {
-  "attack": 0.725,
-  "defense": 0.652
+  "attack": 0.732,
+  "defense": 0.601
  },
  "Crystal Palace": {
-  "attack": 0.701,
-  "defense": 1.74
+  "attack": 0.704,
+  "defense": 1.743
  },
  "Nottingham Forest": {
-  "attack": 0.52,
-  "defense": 1.235
+  "attack": 0.522,
+  "defense": 1.237
  },
  "Tottenham Hotspur": {
-  "attack": 0.483,
-  "defense": 0.703
+  "attack": 0.488,
+  "defense": 0.708
  },
  "Coventry City": {
-  "attack": 0.559,
-  "defense": 1.402
+  "attack": 0.563,
+  "defense": 1.397
  },
  "Ipswich Town": {
-  "attack": 0.663,
-  "defense": 2.166
+  "attack": 0.666,
+  "defense": 2.17
  },
  "Hull City": {
-  "attack": 0.924,
-  "defense": 0.608
+  "attack": 0.93,
+  "defense": 0.609
  }
 }

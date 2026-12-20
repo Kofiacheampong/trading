@@ -1,5 +1,5 @@
 {
- "bankroll": 121.21,
+ "bankroll": 119.12,
  "bets": [
   {
    "event_id": "eb2553d10d63dc912b99f8fd0d675721",
@@ -2699,8 +2699,12 @@
    "entered": "2026-12-12",
    "closing_odds": 1.38,
    "closing_ts": "2026-12-19T15:00:04+00:00",
-   "result": null,
-   "pnl": null
+   "result": "loss",
+   "pnl": -0.5,
+   "settled": "2026-12-20",
+   "home_score": 1,
+   "away_score": 1,
+   "clv": 2.9
   },
   {
    "event_id": "66284619d2539becc21eabc92bcfdc67",
@@ -2715,8 +2719,12 @@
    "entered": "2026-12-12",
    "closing_odds": 4.6,
    "closing_ts": "2026-12-19T15:00:04+00:00",
-   "result": null,
-   "pnl": null
+   "result": "loss",
+   "pnl": -0.5,
+   "settled": "2026-12-20",
+   "home_score": 3,
+   "away_score": 0,
+   "clv": -10.87
   },
   {
    "event_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
@@ -2731,8 +2739,12 @@
    "entered": "2026-12-13",
    "closing_odds": 3.8,
    "closing_ts": "2026-12-19T15:00:04+00:00",
-   "result": null,
-   "pnl": null
+   "result": "loss",
+   "pnl": -0.5,
+   "settled": "2026-12-20",
+   "home_score": 2,
+   "away_score": 1,
+   "clv": 2.63
   },
   {
    "event_id": "e659a79df5633ddadf312a6330fbc67b",
@@ -2745,8 +2757,8 @@
    "edge": 0.079,
    "stake": 0.5,
    "entered": "2026-12-13",
-   "closing_odds": 1.29,
-   "closing_ts": "2026-12-19T15:00:04+00:00",
+   "closing_odds": 1.08,
+   "closing_ts": "2026-12-20T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2761,8 +2773,8 @@
    "edge": 0.057,
    "stake": 0.5,
    "entered": "2026-12-13",
-   "closing_odds": 2.35,
-   "closing_ts": "2026-12-19T15:00:04+00:00",
+   "closing_odds": 21.0,
+   "closing_ts": "2026-12-20T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2777,8 +2789,8 @@
    "edge": 0.043,
    "stake": 0.5,
    "entered": "2026-12-13",
-   "closing_odds": 3.3,
-   "closing_ts": "2026-12-19T15:00:04+00:00",
+   "closing_odds": 4.4,
+   "closing_ts": "2026-12-20T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2793,8 +2805,8 @@
    "edge": 0.167,
    "stake": 1.36,
    "entered": "2026-12-13",
-   "closing_odds": 3.6,
-   "closing_ts": "2026-12-19T15:00:04+00:00",
+   "closing_odds": 12.0,
+   "closing_ts": "2026-12-20T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2809,8 +2821,8 @@
    "edge": 0.282,
    "stake": 0.5,
    "entered": "2026-12-14",
-   "closing_odds": 1.37,
-   "closing_ts": "2026-12-19T15:00:04+00:00",
+   "closing_odds": 1.36,
+   "closing_ts": "2026-12-20T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2826,7 +2838,7 @@
    "stake": 0.5,
    "entered": "2026-12-15",
    "closing_odds": 3.3,
-   "closing_ts": "2026-12-19T15:00:04+00:00",
+   "closing_ts": "2026-12-20T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2843,8 +2855,12 @@
    "entered": "2026-12-17",
    "closing_odds": 7.5,
    "closing_ts": "2026-12-19T15:00:04+00:00",
-   "result": null,
-   "pnl": null
+   "result": "loss",
+   "pnl": -0.59,
+   "settled": "2026-12-20",
+   "home_score": 2,
+   "away_score": 1,
+   "clv": -6.67
   },
   {
    "event_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
@@ -2857,8 +2873,8 @@
    "edge": 0.047,
    "stake": 0.5,
    "entered": "2026-12-19",
-   "closing_odds": null,
-   "closing_ts": null,
+   "closing_odds": 3.4,
+   "closing_ts": "2026-12-20T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2873,8 +2889,8 @@
    "edge": 0.069,
    "stake": 0.5,
    "entered": "2026-12-19",
-   "closing_odds": null,
-   "closing_ts": null,
+   "closing_odds": 3.5,
+   "closing_ts": "2026-12-20T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2889,8 +2905,8 @@
    "edge": 0.16,
    "stake": 0.5,
    "entered": "2026-12-19",
-   "closing_odds": null,
-   "closing_ts": null,
+   "closing_odds": 3.3,
+   "closing_ts": "2026-12-20T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2905,8 +2921,8 @@
    "edge": 0.418,
    "stake": 0.5,
    "entered": "2026-12-19",
-   "closing_odds": null,
-   "closing_ts": null,
+   "closing_odds": 1.77,
+   "closing_ts": "2026-12-20T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2921,8 +2937,8 @@
    "edge": 0.052,
    "stake": 0.5,
    "entered": "2026-12-19",
-   "closing_odds": null,
-   "closing_ts": null,
+   "closing_odds": 3.5,
+   "closing_ts": "2026-12-20T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2937,8 +2953,8 @@
    "edge": 0.095,
    "stake": 0.5,
    "entered": "2026-12-19",
-   "closing_odds": null,
-   "closing_ts": null,
+   "closing_odds": 3.5,
+   "closing_ts": "2026-12-20T15:00:03+00:00",
    "result": null,
    "pnl": null
   },
@@ -2953,6 +2969,70 @@
    "edge": 0.047,
    "stake": 0.5,
    "entered": "2026-12-19",
+   "closing_odds": 4.5,
+   "closing_ts": "2026-12-20T15:00:03+00:00",
+   "result": null,
+   "pnl": null
+  },
+  {
+   "event_id": "680ffa7384c1137e4ff2049506e55af2",
+   "home": "Hull City",
+   "away": "Liverpool",
+   "commence": "2026-12-26T17:30:00Z",
+   "market": "h2h_home",
+   "odds": 5.3,
+   "model_prob": 0.393,
+   "edge": 0.217,
+   "stake": 2.0,
+   "entered": "2026-12-20",
+   "closing_odds": null,
+   "closing_ts": null,
+   "result": null,
+   "pnl": null
+  },
+  {
+   "event_id": "680ffa7384c1137e4ff2049506e55af2",
+   "home": "Hull City",
+   "away": "Liverpool",
+   "commence": "2026-12-26T17:30:00Z",
+   "market": "h2h_draw",
+   "odds": 4.4,
+   "model_prob": 0.342,
+   "edge": 0.13,
+   "stake": 1.43,
+   "entered": "2026-12-20",
+   "closing_odds": null,
+   "closing_ts": null,
+   "result": null,
+   "pnl": null
+  },
+  {
+   "event_id": "ea74062cacb8d0c5b9267b578f2c63db",
+   "home": "Newcastle United",
+   "away": "Manchester City",
+   "commence": "2026-12-26T20:00:00Z",
+   "market": "h2h_away",
+   "odds": 1.77,
+   "model_prob": 0.761,
+   "edge": 0.234,
+   "stake": 0.5,
+   "entered": "2026-12-20",
+   "closing_odds": null,
+   "closing_ts": null,
+   "result": null,
+   "pnl": null
+  },
+  {
+   "event_id": "35e5fdddd98872b3c4efe4a58ce46563",
+   "home": "Coventry City",
+   "away": "Chelsea",
+   "commence": "2026-12-27T14:00:00Z",
+   "market": "h2h_away",
+   "odds": 1.65,
+   "model_prob": 0.631,
+   "edge": 0.068,
+   "stake": 0.5,
+   "entered": "2026-12-20",
    "closing_odds": null,
    "closing_ts": null,
    "result": null,
