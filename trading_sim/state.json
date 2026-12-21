@@ -1,5 +1,5 @@
 {
- "cash": 1167.8718755953275,
+ "cash": 1296.1818653182663,
  "positions": {
   "LULU": {
    "shares": 1.2742,
@@ -14,13 +14,6 @@
    "entry_date": "2026-12-10",
    "notional": 120.0,
    "sma20": 57.5
-  },
-  "ZTS": {
-   "shares": 1.5709,
-   "entry": 76.38999938964844,
-   "entry_date": "2026-12-16",
-   "notional": 120.0,
-   "sma20": 80.93
   }
  },
  "closed": [
@@ -144,6 +137,17 @@
    "pnl_usd": -8.17,
    "hold_days": 8,
    "reason": "stop-loss"
+  },
+  {
+   "ticker": "ZTS",
+   "entry": 76.39,
+   "exit": 81.68,
+   "entry_date": "2026-12-16",
+   "exit_date": "2026-12-21",
+   "pnl_pct": 6.92,
+   "pnl_usd": 8.31,
+   "hold_days": 3,
+   "reason": "take-profit"
   }
  ],
  "puts": [
@@ -816,6 +820,51 @@
    "credit": 0.18,
    "outcome": "win",
    "expiry_close": 55.37
+  },
+  {
+   "ticker": "LULU",
+   "date": "2026-12-21",
+   "strike": 80.0,
+   "spot": 89.94,
+   "expiry": "2026-12-24",
+   "credit": 0.96,
+   "outcome": null
+  },
+  {
+   "ticker": "KMB",
+   "date": "2026-12-21",
+   "strike": 92.5,
+   "spot": 102.59,
+   "expiry": "2026-12-24",
+   "credit": 1.11,
+   "outcome": null
+  },
+  {
+   "ticker": "ZTS",
+   "date": "2026-12-21",
+   "strike": 72.5,
+   "spot": 81.68,
+   "expiry": "2027-01-15",
+   "credit": 0.87,
+   "outcome": null
+  },
+  {
+   "ticker": "PYPL",
+   "date": "2026-12-21",
+   "strike": 50.0,
+   "spot": 55.42,
+   "expiry": "2026-12-24",
+   "credit": 0.6,
+   "outcome": null
+  },
+  {
+   "ticker": "PAYC",
+   "date": "2026-12-21",
+   "strike": 217.5,
+   "spot": 241.89,
+   "expiry": "2027-01-15",
+   "credit": 2.61,
+   "outcome": null
   }
  ],
  "events": [],
@@ -4981,6 +5030,49 @@
     "oversold_quality(-36% vs 200ma)",
     "breakout(volx1.7)"
    ]
+  },
+  {
+   "ticker": "TE",
+   "date": "2026-12-21",
+   "price": 0.62,
+   "score": 82.5,
+   "rsi": 24.9,
+   "relvol": 3.52,
+   "vs_200ma": -87.6,
+   "vs_52w_high": -94.8,
+   "flags": [
+    "oversold_quality(-88% vs 200ma)",
+    "rsi(25)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "ONDS",
+   "date": "2026-12-21",
+   "price": 5.15,
+   "score": 62.5,
+   "rsi": 60.6,
+   "relvol": 1.77,
+   "vs_200ma": -35.2,
+   "vs_52w_high": -63.2,
+   "flags": [
+    "oversold_quality(-35% vs 200ma)",
+    "breakout(volx1.8)"
+   ]
+  },
+  {
+   "ticker": "LULU",
+   "date": "2026-12-21",
+   "price": 89.94,
+   "score": 61.9,
+   "rsi": 35.3,
+   "relvol": 1.11,
+   "vs_200ma": -25.1,
+   "vs_52w_high": -58.3,
+   "flags": [
+    "oversold_quality(-25% vs 200ma)",
+    "near_52w_low"
+   ]
   }
  ],
  "lottery": {
@@ -5436,6 +5528,14 @@
    "exit": 7313.5,
    "reason": "sl",
    "pnl": -100.0
+  },
+  {
+   "date": "2026-12-21",
+   "side": "long",
+   "entry": 7388.5,
+   "exit": 7418.5,
+   "reason": "tp",
+   "pnl": 150.0
   }
  ],
  "fade_flags": [],
@@ -7625,6 +7725,18 @@
    "ticker": "ZTS",
    "reason": "low premium",
    "yield": 0.47
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "KMB",
+   "reason": "low premium",
+   "yield": 0.4
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "ZTS",
+   "reason": "low premium",
+   "yield": 0.55
   }
  ],
  "value_cache": {
@@ -8621,15 +8733,10 @@
  },
  "fetch_health": {
   "es_5m": {
-   "last_ok": "2026-12-18T21:15:08+00:00",
-   "last_try": "2026-12-18T21:15:08+00:00",
+   "last_ok": "2026-12-21T21:15:12+00:00",
+   "last_try": "2026-12-21T21:15:12+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-12-03T21:15:08+00:00",
-     "ok": true,
-     "note": "194 bars for 2026-12-03"
-    },
     {
      "ts": "2026-12-04T21:15:06+00:00",
      "ok": true,
@@ -8684,19 +8791,19 @@
      "ts": "2026-12-18T21:15:08+00:00",
      "ok": true,
      "note": "194 bars for 2026-12-18"
+    },
+    {
+     "ts": "2026-12-21T21:15:12+00:00",
+     "ok": true,
+     "note": "195 bars for 2026-12-21"
     }
    ]
   },
   "yahoo": {
-   "last_ok": "2026-12-18T21:15:08+00:00",
-   "last_try": "2026-12-18T21:15:08+00:00",
+   "last_ok": "2026-12-21T21:15:12+00:00",
+   "last_try": "2026-12-21T21:15:12+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-12-03T21:15:08+00:00",
-     "ok": true,
-     "note": "ok=9 fail=0"
-    },
     {
      "ts": "2026-12-04T21:15:06+00:00",
      "ok": true,
@@ -8751,6 +8858,11 @@
      "ts": "2026-12-18T21:15:08+00:00",
      "ok": true,
      "note": "ok=16 fail=0"
+    },
+    {
+     "ts": "2026-12-21T21:15:12+00:00",
+     "ok": true,
+     "note": "ok=10 fail=0"
     }
    ]
   }

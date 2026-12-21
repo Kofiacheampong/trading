@@ -49,14 +49,14 @@
  },
  "Los Angeles Clippers": {
   "off": 0.9762,
-  "def": 1.0211
+  "def": 1.0212
  },
  "Los Angeles Lakers": {
   "off": 1.0308,
   "def": 0.9884
  },
  "Memphis Grizzlies": {
-  "off": 1.0382,
+  "off": 1.0381,
   "def": 0.9825
  },
  "Miami Heat": {
@@ -93,7 +93,7 @@
  },
  "Phoenix Suns": {
   "off": 1.002,
-  "def": 1.0128
+  "def": 1.0127
  },
  "Portland Trail Blazers": {
   "off": 1.0246,
