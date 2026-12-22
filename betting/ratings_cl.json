@@ -1,45 +1,21 @@
 {
- "Barcelona": {
-  "attack": 1.003,
+ "Paris Saint-Germain": {
+  "attack": 1.001,
+  "defense": 0.999
+ },
+ "Porto": {
+  "attack": 1.001,
   "defense": 0.998
  },
- "Villarreal": {
-  "attack": 1.001,
+ "Real Madrid": {
+  "attack": 1.003,
   "defense": 1.001
  },
- "Feyenoord": {
+ "Club Brugge": {
   "attack": 0.999,
-  "defense": 1.003
- },
- "VfB Stuttgart": {
-  "attack": 0.977,
   "defense": 1.001
  },
- "Lille": {
-  "attack": 1.001,
-  "defense": 0.979
- },
- "AEK Athens": {
-  "attack": 1.003,
-  "defense": 1.003
- },
- "Real Betis": {
-  "attack": 1.001,
-  "defense": 0.998
- },
- "Atletico Madrid": {
-  "attack": 1.001,
-  "defense": 0.999
- },
- "Inter Milan": {
-  "attack": 1.001,
-  "defense": 0.999
- },
- "Viking FK": {
-  "attack": 1.001,
-  "defense": 1.003
- },
- "LASK": {
+ "Napoli": {
   "attack": 1.001,
   "defense": 1.001
  },
@@ -47,36 +23,60 @@
   "attack": 1.001,
   "defense": 1.001
  },
- "Napoli": {
+ "AEK Athens": {
   "attack": 1.002,
-  "defense": 1.001
- },
- "Club Brugge": {
-  "attack": 0.999,
   "defense": 1.002
  },
  "Borussia Dortmund": {
-  "attack": 1.002,
+  "attack": 1.001,
   "defense": 1.001
+ },
+ "Viking FK": {
+  "attack": 1.001,
+  "defense": 1.002
  },
  "Slovan Bratislava": {
-  "attack": 0.998,
+  "attack": 0.999,
   "defense": 1.001
  },
- "Porto": {
-  "attack": 1.002,
-  "defense": 0.997
+ "Feyenoord": {
+  "attack": 0.999,
+  "defense": 1.002
  },
- "Paris Saint-Germain": {
+ "Villarreal": {
+  "attack": 1.001,
+  "defense": 1.001
+ },
+ "VfB Stuttgart": {
+  "attack": 0.985,
+  "defense": 1.001
+ },
+ "Lille": {
+  "attack": 1.001,
+  "defense": 0.986
+ },
+ "Atletico Madrid": {
+  "attack": 1.001,
+  "defense": 0.999
+ },
+ "LASK": {
+  "attack": 1.001,
+  "defense": 1.001
+ },
+ "Real Betis": {
+  "attack": 1.001,
+  "defense": 0.999
+ },
+ "Inter Milan": {
   "attack": 1.001,
   "defense": 0.999
  },
  "Galatasaray": {
-  "attack": 1.003,
+  "attack": 1.002,
   "defense": 1.0
  },
- "Real Madrid": {
-  "attack": 1.005,
-  "defense": 1.001
+ "Barcelona": {
+  "attack": 1.002,
+  "defense": 0.999
  }
 }
