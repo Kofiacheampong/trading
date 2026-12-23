@@ -5118,6 +5118,50 @@
     "rsi(33)",
     "near_52w_low"
    ]
+  },
+  {
+   "ticker": "TE",
+   "date": "2026-12-23",
+   "price": 0.56,
+   "score": 82.5,
+   "rsi": 23.8,
+   "relvol": 3.16,
+   "vs_200ma": -88.8,
+   "vs_52w_high": -95.4,
+   "flags": [
+    "oversold_quality(-89% vs 200ma)",
+    "rsi(24)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "FCEL",
+   "date": "2026-12-23",
+   "price": 6.16,
+   "score": 72.5,
+   "rsi": 33.0,
+   "relvol": 0.76,
+   "vs_200ma": -59.1,
+   "vs_52w_high": -82.9,
+   "flags": [
+    "oversold_quality(-59% vs 200ma)",
+    "rsi(33)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "SMR",
+   "date": "2026-12-23",
+   "price": 2.86,
+   "score": 65.5,
+   "rsi": 35.3,
+   "relvol": 0.88,
+   "vs_200ma": -67.1,
+   "vs_52w_high": -86.1,
+   "flags": [
+    "oversold_quality(-67% vs 200ma)",
+    "near_52w_low"
+   ]
   }
  ],
  "lottery": {
@@ -7802,6 +7846,18 @@
    "ticker": "ZTS",
    "reason": "low premium",
    "yield": 0.57
+  },
+  {
+   "date": "2026-12-23",
+   "ticker": "KMB",
+   "reason": "low premium",
+   "yield": 0.22
+  },
+  {
+   "date": "2026-12-23",
+   "ticker": "ZTS",
+   "reason": "low premium",
+   "yield": 0.57
   }
  ],
  "value_cache": {
@@ -8798,15 +8854,10 @@
  },
  "fetch_health": {
   "es_5m": {
-   "last_ok": "2026-12-22T21:15:07+00:00",
-   "last_try": "2026-12-22T21:15:07+00:00",
+   "last_ok": "2026-12-23T21:15:08+00:00",
+   "last_try": "2026-12-23T21:15:08+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-12-07T21:15:08+00:00",
-     "ok": true,
-     "note": "195 bars for 2026-12-07"
-    },
     {
      "ts": "2026-12-08T21:15:07+00:00",
      "ok": true,
@@ -8861,19 +8912,19 @@
      "ts": "2026-12-22T21:15:07+00:00",
      "ok": true,
      "note": "194 bars for 2026-12-22"
+    },
+    {
+     "ts": "2026-12-23T21:15:08+00:00",
+     "ok": true,
+     "note": "194 bars for 2026-12-23"
     }
    ]
   },
   "yahoo": {
-   "last_ok": "2026-12-22T21:15:07+00:00",
-   "last_try": "2026-12-22T21:15:07+00:00",
+   "last_ok": "2026-12-23T21:15:08+00:00",
+   "last_try": "2026-12-23T21:15:08+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-12-07T21:15:08+00:00",
-     "ok": true,
-     "note": "ok=4 fail=0"
-    },
     {
      "ts": "2026-12-08T21:15:07+00:00",
      "ok": true,
@@ -8926,6 +8977,11 @@
     },
     {
      "ts": "2026-12-22T21:15:07+00:00",
+     "ok": true,
+     "note": "ok=10 fail=0"
+    },
+    {
+     "ts": "2026-12-23T21:15:08+00:00",
      "ok": true,
      "note": "ok=10 fail=0"
     }

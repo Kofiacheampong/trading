@@ -1,82 +1,82 @@
 {
  "Arsenal": {
-  "attack": 2.046,
-  "defense": 0.341
+  "attack": 2.047,
+  "defense": 0.346
  },
  "Manchester City": {
-  "attack": 2.407,
-  "defense": 0.633
+  "attack": 2.418,
+  "defense": 0.635
  },
  "Manchester United": {
-  "attack": 0.833,
-  "defense": 1.892
+  "attack": 0.847,
+  "defense": 1.89
  },
  "Aston Villa": {
-  "attack": 1.146,
-  "defense": 0.698
+  "attack": 1.152,
+  "defense": 0.644
  },
  "Liverpool": {
-  "attack": 0.946,
-  "defense": 0.696
+  "attack": 0.95,
+  "defense": 0.698
  },
  "Bournemouth": {
-  "attack": 1.164,
-  "defense": 0.905
+  "attack": 1.169,
+  "defense": 0.908
  },
  "Sunderland": {
-  "attack": 0.509,
-  "defense": 0.793
+  "attack": 0.511,
+  "defense": 0.795
  },
  "Brighton & Hove Albion": {
-  "attack": 0.736,
-  "defense": 0.443
+  "attack": 0.739,
+  "defense": 0.444
  },
  "Brentford": {
-  "attack": 1.684,
-  "defense": 0.646
+  "attack": 1.691,
+  "defense": 0.648
  },
  "Chelsea": {
-  "attack": 1.101,
-  "defense": 1.172
+  "attack": 1.017,
+  "defense": 1.177
  },
  "Fulham": {
-  "attack": 0.882,
-  "defense": 1.204
+  "attack": 0.886,
+  "defense": 1.207
  },
  "Newcastle United": {
-  "attack": 1.226,
-  "defense": 1.018
+  "attack": 1.231,
+  "defense": 1.021
  },
  "Everton": {
-  "attack": 0.728,
-  "defense": 1.068
+  "attack": 0.731,
+  "defense": 1.071
  },
  "Leeds United": {
-  "attack": 0.746,
-  "defense": 0.558
+  "attack": 0.749,
+  "defense": 0.56
  },
  "Crystal Palace": {
-  "attack": 0.724,
-  "defense": 1.761
+  "attack": 0.727,
+  "defense": 1.766
  },
  "Nottingham Forest": {
-  "attack": 0.534,
-  "defense": 1.243
+  "attack": 0.536,
+  "defense": 1.247
  },
  "Tottenham Hotspur": {
-  "attack": 0.5,
-  "defense": 0.72
+  "attack": 0.502,
+  "defense": 0.722
  },
  "Coventry City": {
-  "attack": 0.572,
-  "defense": 1.398
+  "attack": 0.574,
+  "defense": 1.402
  },
  "Ipswich Town": {
-  "attack": 0.571,
-  "defense": 2.198
+  "attack": 0.573,
+  "defense": 2.204
  },
  "Hull City": {
-  "attack": 0.943,
-  "defense": 0.614
+  "attack": 0.947,
+  "defense": 0.616
  }
 }

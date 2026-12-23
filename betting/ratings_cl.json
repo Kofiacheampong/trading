@@ -1,21 +1,29 @@
 {
- "Paris Saint-Germain": {
+ "Real Madrid": {
+  "attack": 1.002,
+  "defense": 1.001
+ },
+ "VfB Stuttgart": {
+  "attack": 0.99,
+  "defense": 1.001
+ },
+ "Viking FK": {
+  "attack": 1.001,
+  "defense": 1.001
+ },
+ "Real Betis": {
   "attack": 1.001,
   "defense": 0.999
  },
- "Porto": {
+ "LASK": {
   "attack": 1.001,
-  "defense": 0.998
- },
- "Real Madrid": {
-  "attack": 1.003,
   "defense": 1.001
  },
- "Club Brugge": {
-  "attack": 0.999,
-  "defense": 1.001
+ "Atletico Madrid": {
+  "attack": 1.001,
+  "defense": 0.999
  },
- "Napoli": {
+ "Villarreal": {
   "attack": 1.001,
   "defense": 1.001
  },
@@ -24,59 +32,51 @@
   "defense": 1.001
  },
  "AEK Athens": {
-  "attack": 1.002,
-  "defense": 1.002
- },
- "Borussia Dortmund": {
   "attack": 1.001,
   "defense": 1.001
- },
- "Viking FK": {
-  "attack": 1.001,
-  "defense": 1.002
  },
  "Slovan Bratislava": {
   "attack": 0.999,
   "defense": 1.001
- },
- "Feyenoord": {
-  "attack": 0.999,
-  "defense": 1.002
- },
- "Villarreal": {
-  "attack": 1.001,
-  "defense": 1.001
- },
- "VfB Stuttgart": {
-  "attack": 0.985,
-  "defense": 1.001
- },
- "Lille": {
-  "attack": 1.001,
-  "defense": 0.986
- },
- "Atletico Madrid": {
-  "attack": 1.001,
-  "defense": 0.999
- },
- "LASK": {
-  "attack": 1.001,
-  "defense": 1.001
- },
- "Real Betis": {
-  "attack": 1.001,
-  "defense": 0.999
  },
  "Inter Milan": {
   "attack": 1.001,
   "defense": 0.999
  },
  "Galatasaray": {
-  "attack": 1.002,
+  "attack": 1.001,
   "defense": 1.0
  },
  "Barcelona": {
-  "attack": 1.002,
+  "attack": 1.001,
   "defense": 0.999
+ },
+ "Napoli": {
+  "attack": 1.001,
+  "defense": 1.001
+ },
+ "Porto": {
+  "attack": 1.001,
+  "defense": 0.999
+ },
+ "Borussia Dortmund": {
+  "attack": 1.001,
+  "defense": 1.001
+ },
+ "Paris Saint-Germain": {
+  "attack": 1.001,
+  "defense": 0.999
+ },
+ "Lille": {
+  "attack": 1.001,
+  "defense": 0.991
+ },
+ "Feyenoord": {
+  "attack": 0.999,
+  "defense": 1.001
+ },
+ "Club Brugge": {
+  "attack": 0.999,
+  "defense": 1.001
  }
 }
