@@ -9,14 +9,14 @@
  },
  "Brooklyn Nets": {
   "off": 0.9853,
-  "def": 1.0406
+  "def": 1.0405
  },
  "Charlotte Hornets": {
-  "off": 0.9264,
+  "off": 0.9265,
   "def": 0.9878
  },
  "Chicago Bulls": {
-  "off": 1.0209,
+  "off": 1.021,
   "def": 1.0588
  },
  "Cleveland Cavaliers": {
@@ -45,7 +45,7 @@
  },
  "Indiana Pacers": {
   "off": 0.9872,
-  "def": 1.0149
+  "def": 1.0148
  },
  "Los Angeles Clippers": {
   "off": 0.9761,
@@ -56,12 +56,12 @@
   "def": 0.9884
  },
  "Memphis Grizzlies": {
-  "off": 1.0381,
+  "off": 1.0382,
   "def": 0.9824
  },
  "Miami Heat": {
   "off": 1.0435,
-  "def": 1.0355
+  "def": 1.0356
  },
  "Milwaukee Bucks": {
   "off": 0.9749,
@@ -77,7 +77,7 @@
  },
  "New York Knicks": {
   "off": 0.9768,
-  "def": 0.9468
+  "def": 0.9469
  },
  "Oklahoma City Thunder": {
   "off": 1.0007,
@@ -85,14 +85,14 @@
  },
  "Orlando Magic": {
   "off": 0.9675,
-  "def": 0.985
+  "def": 0.9851
  },
  "Philadelphia 76ers": {
   "off": 1.0068,
   "def": 0.9979
  },
  "Phoenix Suns": {
-  "off": 1.002,
+  "off": 1.0019,
   "def": 1.0127
  },
  "Portland Trail Blazers": {
@@ -104,15 +104,15 @@
   "def": 1.0454
  },
  "San Antonio Spurs": {
-  "off": 1.0266,
+  "off": 1.0265,
   "def": 0.9509
  },
  "Toronto Raptors": {
   "off": 0.9983,
-  "def": 0.9855
+  "def": 0.9856
  },
  "Utah Jazz": {
-  "off": 0.9683,
+  "off": 0.9684,
   "def": 1.0151
  },
  "Washington Wizards": {

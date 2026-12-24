@@ -828,7 +828,8 @@
    "spot": 89.94,
    "expiry": "2026-12-24",
    "credit": 0.96,
-   "outcome": null
+   "outcome": "win",
+   "expiry_close": 96.18
   },
   {
    "ticker": "KMB",
@@ -837,7 +838,8 @@
    "spot": 102.59,
    "expiry": "2026-12-24",
    "credit": 1.11,
-   "outcome": null
+   "outcome": "win",
+   "expiry_close": 103.35
   },
   {
    "ticker": "ZTS",
@@ -855,7 +857,8 @@
    "spot": 55.42,
    "expiry": "2026-12-24",
    "credit": 0.6,
-   "outcome": null
+   "outcome": "win",
+   "expiry_close": 57.17
   },
   {
    "ticker": "PAYC",
@@ -5072,7 +5075,10 @@
    "flags": [
     "oversold_quality(-25% vs 200ma)",
     "near_52w_low"
-   ]
+   ],
+   "outcome": "bounce",
+   "ret": 6.9,
+   "resolved_date": "2026-12-24"
   },
   {
    "ticker": "TE",
@@ -5161,6 +5167,49 @@
    "flags": [
     "oversold_quality(-67% vs 200ma)",
     "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "TE",
+   "date": "2026-12-24",
+   "price": 0.53,
+   "score": 82.5,
+   "rsi": 23.3,
+   "relvol": 2.44,
+   "vs_200ma": -89.2,
+   "vs_52w_high": -95.6,
+   "flags": [
+    "oversold_quality(-89% vs 200ma)",
+    "rsi(23)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "FCEL",
+   "date": "2026-12-24",
+   "price": 6.11,
+   "score": 72.5,
+   "rsi": 32.7,
+   "relvol": 0.47,
+   "vs_200ma": -59.4,
+   "vs_52w_high": -83.0,
+   "flags": [
+    "oversold_quality(-59% vs 200ma)",
+    "rsi(33)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "KTOS",
+   "date": "2026-12-24",
+   "price": 33.6,
+   "score": 47.5,
+   "rsi": 52.1,
+   "relvol": 0.52,
+   "vs_200ma": -34.9,
+   "vs_52w_high": -74.3,
+   "flags": [
+    "oversold_quality(-35% vs 200ma)"
    ]
   }
  ],
@@ -5633,6 +5682,14 @@
    "exit": 7380.25,
    "reason": "time",
    "pnl": 95.0
+  },
+  {
+   "date": "2026-12-24",
+   "side": "short",
+   "entry": 7487.25,
+   "exit": 7493.5,
+   "reason": "open",
+   "pnl": -31.25
   }
  ],
  "fade_flags": [],
@@ -5882,7 +5939,12 @@
    "yield_pct": 3.9,
    "s20": 36.4,
    "s50": 41.05,
-   "outcome": null
+   "outcome": "assigned",
+   "settle": 41.56,
+   "pnl_usd": 459.0,
+   "ret_pct": 12.82,
+   "hold_pct": 16.06,
+   "resolved_date": "2026-12-24"
   },
   {
    "ticker": "PAYC",
@@ -5934,6 +5996,19 @@
    "yield_pct": 2.67,
    "s20": 40.05,
    "s50": 43.73,
+   "outcome": null
+  },
+  {
+   "ticker": "MP",
+   "date": "2026-12-24",
+   "spot": 41.56,
+   "strike": 45.0,
+   "expiry": "2027-01-22",
+   "dte": 29,
+   "premium": 1.82,
+   "yield_pct": 4.38,
+   "s20": 37.24,
+   "s50": 37.49,
    "outcome": null
   }
  ],
@@ -7858,6 +7933,18 @@
    "ticker": "ZTS",
    "reason": "low premium",
    "yield": 0.57
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "KMB",
+   "reason": "low premium",
+   "yield": 0.14
+  },
+  {
+   "date": "2026-12-24",
+   "ticker": "ZTS",
+   "reason": "low premium",
+   "yield": 0.3
   }
  ],
  "value_cache": {
@@ -8854,15 +8941,10 @@
  },
  "fetch_health": {
   "es_5m": {
-   "last_ok": "2026-12-23T21:15:08+00:00",
-   "last_try": "2026-12-23T21:15:08+00:00",
+   "last_ok": "2026-12-24T21:15:07+00:00",
+   "last_try": "2026-12-24T21:15:07+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-12-08T21:15:07+00:00",
-     "ok": true,
-     "note": "194 bars for 2026-12-08"
-    },
     {
      "ts": "2026-12-09T21:15:07+00:00",
      "ok": true,
@@ -8917,19 +8999,19 @@
      "ts": "2026-12-23T21:15:08+00:00",
      "ok": true,
      "note": "194 bars for 2026-12-23"
+    },
+    {
+     "ts": "2026-12-24T21:15:07+00:00",
+     "ok": true,
+     "note": "43 bars for 2026-12-24"
     }
    ]
   },
   "yahoo": {
-   "last_ok": "2026-12-23T21:15:08+00:00",
-   "last_try": "2026-12-23T21:15:08+00:00",
+   "last_ok": "2026-12-24T21:15:07+00:00",
+   "last_try": "2026-12-24T21:15:07+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-12-08T21:15:07+00:00",
-     "ok": true,
-     "note": "ok=4 fail=0"
-    },
     {
      "ts": "2026-12-09T21:15:07+00:00",
      "ok": true,
@@ -8984,6 +9066,11 @@
      "ts": "2026-12-23T21:15:08+00:00",
      "ok": true,
      "note": "ok=10 fail=0"
+    },
+    {
+     "ts": "2026-12-24T21:15:07+00:00",
+     "ok": true,
+     "note": "ok=16 fail=0"
     }
    ]
   }
