@@ -391,8 +391,8 @@
    "state": "armed"
   },
   "USAR:below:6.5": {
-   "last_notify": "2026-12-24",
-   "last_px": 5.685,
+   "last_notify": "2026-12-25",
+   "last_px": 6.095,
    "since": "2026-12-24",
    "state": "fired"
   },
@@ -434,6 +434,6 @@
   }
  },
  "meta": {
-  "updated": "2026-12-24T20:50:06+00:00"
+  "updated": "2026-12-25T20:50:06+00:00"
  }
 }
