@@ -53,6 +53,20 @@ def _curl(url):
     return out.stdout
 
 
+LAST_ERROR = None
+
+
+def _parse(payload):
+    """The Odds API returns a dict (not a list) on errors such as exhausted
+    quota. Surface that as LAST_ERROR instead of crashing the step."""
+    global LAST_ERROR
+    if isinstance(payload, dict):
+        LAST_ERROR = (f"{payload.get('error_code', 'API_ERROR')} — "
+                      f"{payload.get('message', 'unexpected response')}")
+        return []
+    return payload if isinstance(payload, list) else []
+
+
 def fetch(api_key, sport=SPORT, markets=None):
     """Upcoming events. markets defaults to all three; pass a subset (e.g.
     'spreads,totals') to spend fewer credits on closing snapshots — The Odds
@@ -63,8 +77,10 @@ def fetch(api_key, sport=SPORT, markets=None):
            f"?apiKey={api_key}&regions={REGIONS}&markets={markets or MARKETS}"
            f"&bookmakers={BOOK}&oddsFormat=decimal")
     try:
-        return json.loads(_curl(url))
-    except Exception:
+        return _parse(json.loads(_curl(url)))
+    except Exception as e:
+        global LAST_ERROR
+        LAST_ERROR = f"FETCH_FAILED — {e}"
         return []
 
 
@@ -74,8 +90,10 @@ def fetch_scores(api_key, days=3, sport=SPORT):
     url = (f"https://api.the-odds-api.com/v4/sports/{sport}/scores/"
            f"?apiKey={api_key}&daysFrom={days}")
     try:
-        return json.loads(_curl(url))
-    except Exception:
+        return _parse(json.loads(_curl(url)))
+    except Exception as e:
+        global LAST_ERROR
+        LAST_ERROR = f"FETCH_FAILED — {e}"
         return []
 
 

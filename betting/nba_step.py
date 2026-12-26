@@ -286,6 +286,8 @@ def main(mode="step"):
     fixtures = []
     if api_key:
         fixtures = nba_odds.parse_events(nba_odds.fetch(api_key))
+        if nba_odds.LAST_ERROR:
+            events.append(f"WARN odds feed unavailable: {nba_odds.LAST_ERROR}")
 
     if not api_key:
         # model-only preview so the lane is useful without a key
@@ -328,6 +330,10 @@ def main(mode="step"):
 
     # --- settle + ratings ---
     scores = nba_odds.fetch_scores(api_key)
+    if nba_odds.LAST_ERROR:
+        msg = f"WARN scores feed unavailable: {nba_odds.LAST_ERROR}"
+        if msg not in events:
+            events.append(msg)
     if scores:
         settle_scores(bk, rats, scores, lg, events)
         flag_unresolved(bk, events)
