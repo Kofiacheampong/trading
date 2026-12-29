@@ -99,7 +99,10 @@ def main():
 
     # --- settle + CL rating updates from results ---
     if api_key:
+        odds.LAST_ERROR = None
         scores = odds.fetch_scores(api_key, days=3, sport=SPORT)
+        if odds.LAST_ERROR:
+            events.append(f"WARN odds API (scores): {odds.LAST_ERROR} — no settling this run.")
         for sc in scores:
             if not sc.get("completed"):
                 continue
@@ -142,7 +145,10 @@ def main():
 
     # --- value scan vs FanDuel (UCL) ---
     if api_key:
+        odds.LAST_ERROR = None
         fixtures = odds.parse_fixtures(odds.fetch_odds(api_key, sport=SPORT))
+        if odds.LAST_ERROR:
+            events.append(f"WARN odds API (odds): {odds.LAST_ERROR} — no value scan this run.")
         now = datetime.datetime.now(datetime.timezone.utc)
         skipped_unsettleable = []
         for f in fixtures:

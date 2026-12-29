@@ -1,27 +1,15 @@
 {
+ "Villarreal": {
+  "attack": 1.001,
+  "defense": 1.001
+ },
  "LASK": {
   "attack": 1.001,
   "defense": 1.001
  },
- "Barcelona": {
-  "attack": 1.001,
-  "defense": 0.999
- },
- "Atletico Madrid": {
-  "attack": 1.001,
-  "defense": 0.999
- },
- "Sporting CP": {
+ "Borussia Dortmund": {
   "attack": 1.001,
   "defense": 1.001
- },
- "Porto": {
-  "attack": 1.001,
-  "defense": 0.999
- },
- "Galatasaray": {
-  "attack": 1.001,
-  "defense": 1.0
  },
  "Real Betis": {
   "attack": 1.001,
@@ -31,51 +19,63 @@
   "attack": 1.001,
   "defense": 0.999
  },
+ "VfB Stuttgart": {
+  "attack": 0.996,
+  "defense": 1.001
+ },
+ "Sporting CP": {
+  "attack": 1.001,
+  "defense": 1.001
+ },
+ "Porto": {
+  "attack": 1.001,
+  "defense": 0.999
+ },
+ "Lille": {
+  "attack": 1.001,
+  "defense": 0.996
+ },
  "Feyenoord": {
   "attack": 0.999,
+  "defense": 1.001
+ },
+ "AEK Athens": {
+  "attack": 1.001,
   "defense": 1.001
  },
  "Club Brugge": {
   "attack": 0.999,
   "defense": 1.001
  },
+ "Atletico Madrid": {
+  "attack": 1.001,
+  "defense": 0.999
+ },
  "Napoli": {
   "attack": 1.001,
   "defense": 1.001
  },
+ "Galatasaray": {
+  "attack": 1.001,
+  "defense": 1.0
+ },
+ "Inter Milan": {
+  "attack": 1.001,
+  "defense": 0.999
+ },
+ "Barcelona": {
+  "attack": 1.001,
+  "defense": 0.999
+ },
  "Slovan Bratislava": {
   "attack": 0.999,
-  "defense": 1.001
- },
- "Lille": {
-  "attack": 1.001,
-  "defense": 0.994
- },
- "VfB Stuttgart": {
-  "attack": 0.994,
   "defense": 1.001
  },
  "Viking FK": {
   "attack": 1.001,
   "defense": 1.001
  },
- "Borussia Dortmund": {
-  "attack": 1.001,
-  "defense": 1.001
- },
  "Real Madrid": {
-  "attack": 1.001,
-  "defense": 1.001
- },
- "Villarreal": {
-  "attack": 1.001,
-  "defense": 1.001
- },
- "Inter Milan": {
-  "attack": 1.001,
-  "defense": 0.999
- },
- "AEK Athens": {
   "attack": 1.001,
   "defense": 1.001
  }

@@ -10,6 +10,11 @@ Key: ODDS_API_KEY env var or betting/.env  (signup: the-odds-api.com)
 """
 import json, os, subprocess, datetime
 
+# Last API-level failure (quota, auth, network) so callers can surface it instead
+# of silently treating an error payload as "no games" (2026-12-29: an
+# OUT_OF_USAGE_CREDITS dict made the CL step crash on sc.get()).
+LAST_ERROR = None
+
 BASE = os.path.dirname(os.path.abspath(__file__))
 SPORT = "soccer_epl"
 REGIONS = "us"
@@ -68,6 +73,19 @@ def _curl(url):
     return out.stdout
 
 
+def _checked(payload):
+    """Return a list of events, or [] + LAST_ERROR for an API error payload."""
+    global LAST_ERROR
+    if isinstance(payload, list):
+        return payload
+    if isinstance(payload, dict) and payload.get("message"):
+        code = payload.get("error_code") or "API_ERROR"
+        LAST_ERROR = f"{code}: {payload['message']}"
+    else:
+        LAST_ERROR = f"unexpected payload: {type(payload).__name__}"
+    return []
+
+
 def fetch_odds(api_key, sport=SPORT):
     """Upcoming events with FanDuel h2h + totals. [] if no key / failure."""
     if not api_key:
@@ -76,8 +94,10 @@ def fetch_odds(api_key, sport=SPORT):
            f"?apiKey={api_key}&regions={REGIONS}&markets={MARKETS}"
            f"&bookmakers={BOOK}&oddsFormat=decimal")
     try:
-        return json.loads(_curl(url))
-    except Exception:
+        return _checked(json.loads(_curl(url)))
+    except Exception as e:
+        global LAST_ERROR
+        LAST_ERROR = f"fetch_odds failed: {e}"
         return []
 
 
@@ -88,8 +108,10 @@ def fetch_scores(api_key, days=3, sport=SPORT):
     url = (f"https://api.the-odds-api.com/v4/sports/{sport}/scores/"
            f"?apiKey={api_key}&daysFrom={days}")
     try:
-        return json.loads(_curl(url))
-    except Exception:
+        return _checked(json.loads(_curl(url)))
+    except Exception as e:
+        global LAST_ERROR
+        LAST_ERROR = f"fetch_scores failed: {e}"
         return []
 
 
