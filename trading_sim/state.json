@@ -905,6 +905,33 @@
    "credit": 0.63,
    "outcome": "win",
    "expiry_close": 54.48
+  },
+  {
+   "ticker": "LULU",
+   "date": "2027-01-01",
+   "strike": 90.0,
+   "spot": 98.66,
+   "expiry": "2027-01-08",
+   "credit": 0.21,
+   "outcome": null
+  },
+  {
+   "ticker": "KMB",
+   "date": "2027-01-01",
+   "strike": 90.0,
+   "spot": 99.18,
+   "expiry": "2027-01-08",
+   "credit": 1.08,
+   "outcome": null
+  },
+  {
+   "ticker": "PYPL",
+   "date": "2027-01-01",
+   "strike": 50.0,
+   "spot": 54.48,
+   "expiry": "2027-01-08",
+   "credit": 0.08,
+   "outcome": null
   }
  ],
  "events": [],
@@ -5466,6 +5493,50 @@
     "oversold_quality(-56% vs 200ma)",
     "near_52w_low"
    ]
+  },
+  {
+   "ticker": "FCEL",
+   "date": "2027-01-01",
+   "price": 5.52,
+   "score": 82.5,
+   "rsi": 29.9,
+   "relvol": 0.84,
+   "vs_200ma": -63.3,
+   "vs_52w_high": -84.7,
+   "flags": [
+    "oversold_quality(-63% vs 200ma)",
+    "rsi(30)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "TE",
+   "date": "2027-01-01",
+   "price": 0.51,
+   "score": 82.5,
+   "rsi": 25.9,
+   "relvol": 1.18,
+   "vs_200ma": -89.2,
+   "vs_52w_high": -95.7,
+   "flags": [
+    "oversold_quality(-89% vs 200ma)",
+    "rsi(26)",
+    "near_52w_low"
+   ]
+  },
+  {
+   "ticker": "SMR",
+   "date": "2027-01-01",
+   "price": 2.86,
+   "score": 65.5,
+   "rsi": 38.4,
+   "relvol": 0.76,
+   "vs_200ma": -66.0,
+   "vs_52w_high": -86.1,
+   "flags": [
+    "oversold_quality(-66% vs 200ma)",
+    "near_52w_low"
+   ]
   }
  ],
  "lottery": {
@@ -8272,6 +8343,17 @@
    "date": "2026-12-31",
    "ticker": "ZTS",
    "reason": "no expiry"
+  },
+  {
+   "date": "2027-01-01",
+   "ticker": "KMB",
+   "reason": "low premium",
+   "yield": 0.67
+  },
+  {
+   "date": "2027-01-01",
+   "ticker": "ZTS",
+   "reason": "no expiry"
   }
  ],
  "value_cache": {
@@ -9269,14 +9351,9 @@
  "fetch_health": {
   "es_5m": {
    "last_ok": "2026-12-29T21:15:07+00:00",
-   "last_try": "2026-12-31T21:15:07+00:00",
-   "streak_fail": 2,
+   "last_try": "2027-01-01T21:15:08+00:00",
+   "streak_fail": 3,
    "attempts": [
-    {
-     "ts": "2026-12-16T21:15:07+00:00",
-     "ok": true,
-     "note": "194 bars for 2026-12-16"
-    },
     {
      "ts": "2026-12-17T21:15:08+00:00",
      "ok": true,
@@ -9331,19 +9408,19 @@
      "ts": "2026-12-31T21:15:07+00:00",
      "ok": false,
      "note": "0 bars for 2026-12-31"
+    },
+    {
+     "ts": "2027-01-01T21:15:08+00:00",
+     "ok": false,
+     "note": "0 bars for 2027-01-01"
     }
    ]
   },
   "yahoo": {
-   "last_ok": "2026-12-31T21:15:07+00:00",
-   "last_try": "2026-12-31T21:15:07+00:00",
+   "last_ok": "2027-01-01T21:15:08+00:00",
+   "last_try": "2027-01-01T21:15:08+00:00",
    "streak_fail": 0,
    "attempts": [
-    {
-     "ts": "2026-12-16T21:15:07+00:00",
-     "ok": true,
-     "note": "ok=2 fail=0"
-    },
     {
      "ts": "2026-12-17T21:15:08+00:00",
      "ok": true,
@@ -9396,6 +9473,11 @@
     },
     {
      "ts": "2026-12-31T21:15:07+00:00",
+     "ok": true,
+     "note": "ok=7 fail=0"
+    },
+    {
+     "ts": "2027-01-01T21:15:08+00:00",
      "ok": true,
      "note": "ok=7 fail=0"
     }

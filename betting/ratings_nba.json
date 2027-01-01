@@ -13,7 +13,7 @@
  },
  "Charlotte Hornets": {
   "off": 0.9265,
-  "def": 0.9878
+  "def": 0.9877
  },
  "Chicago Bulls": {
   "off": 1.021,
@@ -45,7 +45,7 @@
  },
  "Indiana Pacers": {
   "off": 0.9872,
-  "def": 1.0148
+  "def": 1.0149
  },
  "Los Angeles Clippers": {
   "off": 0.9761,
@@ -89,7 +89,7 @@
  },
  "Philadelphia 76ers": {
   "off": 1.0068,
-  "def": 0.9979
+  "def": 0.9978
  },
  "Phoenix Suns": {
   "off": 1.0019,
@@ -100,7 +100,7 @@
   "def": 0.9777
  },
  "Sacramento Kings": {
-  "off": 0.9584,
+  "off": 0.9583,
   "def": 1.0454
  },
  "San Antonio Spurs": {
